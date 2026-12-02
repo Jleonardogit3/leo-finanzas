@@ -1,7 +1,7 @@
 {
   "version": 1,
   "serverCreatedAt": "2026-11-02T14:54:19.941Z",
-  "lastUpdated": "2026-12-02T19:33:45.561Z",
+  "lastUpdated": "2026-12-02T19:34:03.421Z",
   "accounts": [
     {
       "id": "acc-1",
@@ -2335,15 +2335,17 @@
       "debtType": "receivable",
       "debtorName": "Andrews",
       "concept": "Préstamo Binance",
-      "originalAmount": 100,
+      "originalAmount": 162,
       "currencyType": "USD_USDT",
-      "appliedRateAtCreation": 1004.3248,
-      "remainingAmount": 100,
+      "appliedRateAtCreation": 1073.7982,
+      "remainingAmount": 162,
       "status": "pending",
       "dueDate": "2026-11-30",
       "createdAt": "2026-11-03T21:44:58.754Z",
-      "updatedAt": "2026-11-03T21:44:58.755Z",
-      "payments": []
+      "updatedAt": "2026-12-02T19:34:03.045Z",
+      "payments": [],
+      "peggedUsdAmount": 162,
+      "lastCalculatedRate": 1073.7982
     }
   ],
   "losses": [
