@@ -218,3 +218,69 @@ export function getMonthOffset(
 ): number {
   return (year - referenceDate.getFullYear()) * 12 + (monthIndex - referenceDate.getMonth());
 }
+
+/**
+ * Formats an explicit human-readable span showing the exact start and end calendar dates assigned.
+ */
+export function formatAssignedDateSpan(start: Date, end: Date): string {
+  const sDay = start.getDate();
+  const sMonth = MONTH_NAMES_SHORT[start.getMonth()];
+  const sYear = start.getFullYear();
+
+  const eDay = end.getDate();
+  const eMonth = MONTH_NAMES_SHORT[end.getMonth()];
+  const eYear = end.getFullYear();
+
+  if (sYear === eYear && start.getMonth() === end.getMonth() && sDay === eDay) {
+    return `${sDay} ${sMonth} ${sYear}`;
+  }
+  if (sYear === eYear && start.getMonth() === end.getMonth()) {
+    return `Del ${sDay} al ${eDay} ${eMonth} ${eYear}`;
+  }
+  if (sYear === eYear) {
+    return `Del ${sDay} ${sMonth} al ${eDay} ${eMonth} ${eYear}`;
+  }
+  return `Del ${sDay} ${sMonth} ${sYear} al ${eDay} ${eMonth} ${eYear}`;
+}
+
+/**
+ * Builds an inclusive `[00:00:00.000 .. 23:59:59.999]` range from two `YYYY-MM-DD` strings.
+ * Automatically swaps if `startDateStr > endDateStr` so the range is always valid.
+ */
+export function getCustomDateRange(
+  startDateStr: string,
+  endDateStr: string,
+  fallbackDate: Date = new Date()
+): PeriodRange {
+  const fallbackDay = new Date(
+    fallbackDate.getFullYear(),
+    fallbackDate.getMonth(),
+    fallbackDate.getDate()
+  );
+  const parsedStart = parseLocalDateInput(startDateStr) ?? fallbackDay;
+  const parsedEnd = parseLocalDateInput(endDateStr) ?? parsedStart;
+
+  const [orderedStart, orderedEnd] =
+    parsedStart.getTime() <= parsedEnd.getTime()
+      ? [parsedStart, parsedEnd]
+      : [parsedEnd, parsedStart];
+
+  const start = new Date(
+    orderedStart.getFullYear(),
+    orderedStart.getMonth(),
+    orderedStart.getDate(),
+    0, 0, 0, 0
+  );
+  const end = new Date(
+    orderedEnd.getFullYear(),
+    orderedEnd.getMonth(),
+    orderedEnd.getDate(),
+    23, 59, 59, 999
+  );
+
+  return {
+    start,
+    end,
+    label: formatAssignedDateSpan(start, end)
+  };
+}

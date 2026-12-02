@@ -9,10 +9,8 @@ import './index.css';
 // PWA Service Worker Registration
 import { registerSW } from 'virtual:pwa-register';
 
-const updateSW = registerSW({
-  onNeedRefresh() {
-    console.info('[PWA] New content available, click to refresh.');
-  },
+registerSW({
+  immediate: true,
   onOfflineReady() {
     console.info('[PWA] App is ready to work 100% offline.');
   },
