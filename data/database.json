@@ -1,7 +1,7 @@
 {
   "version": 1,
   "serverCreatedAt": "2026-11-02T14:54:19.941Z",
-  "lastUpdated": "2026-12-02T20:32:56.422Z",
+  "lastUpdated": "2026-12-02T20:33:22.879Z",
   "accounts": [
     {
       "id": "acc-1",
@@ -2650,6 +2650,17 @@
     }
   ],
   "todos": [
+    {
+      "id": "todo-1796243602360-8fu3g",
+      "title": "Combo 6 franelas",
+      "category": "purchase",
+      "priority": "medium",
+      "estimatedPrice": 36,
+      "currency": "USD",
+      "status": "pending",
+      "createdAt": "2026-12-02T20:33:22.360Z",
+      "updatedAt": "2026-12-02T20:33:22.360Z"
+    },
     {
       "id": "todo-1796243576000-vdqt7",
       "title": "Smart watch",
