@@ -1,44 +1,44 @@
 {
   "version": 1,
   "serverCreatedAt": "2026-11-02T14:54:19.941Z",
-  "lastUpdated": "2026-12-02T20:34:59.481Z",
+  "lastUpdated": "2026-12-02T20:38:35.811Z",
   "accounts": [
     {
       "id": "acc-1",
       "name": "Banco de Venezuela",
       "type": "bank_ves",
       "currency": "VES",
-      "currentBalance": 1335.43,
-      "updatedAt": "2026-11-23T21:03:08.779Z",
-      "digitalUsdBalance": 0,
+      "currentBalance": 619.87,
+      "updatedAt": "2026-12-02T20:38:35.452Z",
+      "digitalUsdBalance": 0.18,
       "physicalUsdBalance": 0,
-      "initialDigitalUsdBalance": 0,
+      "initialDigitalUsdBalance": 0.18,
       "initialPhysicalUsdBalance": 0,
-      "balanceBaseVes": 115118.74,
-      "balanceBaseDigitalUsd": 0,
+      "balanceBaseVes": 114403.18,
+      "balanceBaseDigitalUsd": 0.18,
       "balanceBasePhysicalUsd": 0,
-      "balanceBaseUpdatedAt": "2026-11-23T21:03:08.779Z"
+      "balanceBaseUpdatedAt": "2026-12-02T20:38:35.452Z"
     },
     {
       "name": "Banco Provincial (BBVA)",
       "type": "bank_ves",
       "currency": "VES",
       "initialBalance": 29489.04,
-      "digitalUsdBalance": 402.89,
+      "digitalUsdBalance": 300.22,
       "initialDigitalUsdBalance": 931.32,
-      "physicalUsdBalance": 84.31,
+      "physicalUsdBalance": 150.31,
       "initialPhysicalUsdBalance": 0.3,
       "color": "#1D4ED8",
       "icon": "Landmark",
       "bankCode": "0108",
       "id": "acc-2",
-      "currentBalance": 49135.49,
+      "currentBalance": 100502.58,
       "createdAt": "1970-01-01T00:00:00.000Z",
-      "updatedAt": "2026-11-23T21:03:08.779Z",
-      "balanceBaseVes": 37511.04,
-      "balanceBaseDigitalUsd": 931.49,
-      "balanceBasePhysicalUsd": 0.3,
-      "balanceBaseUpdatedAt": "2026-11-23T21:03:08.779Z"
+      "updatedAt": "2026-12-02T20:38:35.452Z",
+      "balanceBaseVes": 88878.13,
+      "balanceBaseDigitalUsd": 828.82,
+      "balanceBasePhysicalUsd": 66.3,
+      "balanceBaseUpdatedAt": "2026-12-02T20:38:35.452Z"
     },
     {
       "name": "Banco Mercantil",
@@ -53,13 +53,13 @@
       "icon": "Building",
       "bankCode": "0105",
       "id": "acc-3",
-      "currentBalance": 38.31,
+      "currentBalance": 143.95,
       "createdAt": "1970-01-01T00:00:00.000Z",
-      "updatedAt": "2026-11-23T21:03:08.779Z",
-      "balanceBaseVes": 40.97,
+      "updatedAt": "2026-12-02T20:38:35.452Z",
+      "balanceBaseVes": 146.61,
       "balanceBaseDigitalUsd": 0,
       "balanceBasePhysicalUsd": 0,
-      "balanceBaseUpdatedAt": "2026-11-23T21:03:08.779Z"
+      "balanceBaseUpdatedAt": "2026-12-02T20:38:35.452Z"
     },
     {
       "name": "Banco Nacional de Crédito (BNC)",
@@ -88,20 +88,20 @@
       "currency": "VES",
       "initialBalance": 106.83,
       "digitalUsdBalance": 0.02,
-      "initialDigitalUsdBalance": 0,
+      "initialDigitalUsdBalance": 0.02,
       "physicalUsdBalance": 0,
       "initialPhysicalUsdBalance": 0,
       "color": "#B45309",
       "icon": "ShieldCheck",
       "bankCode": "0163",
       "id": "acc-5",
-      "currentBalance": 647.66,
+      "currentBalance": 29.99,
       "createdAt": "1970-01-01T00:00:00.000Z",
-      "updatedAt": "2026-11-23T21:03:08.779Z",
-      "balanceBaseVes": 820.83,
+      "updatedAt": "2026-12-02T20:38:35.452Z",
+      "balanceBaseVes": 203.16,
       "balanceBaseDigitalUsd": 0,
       "balanceBasePhysicalUsd": 0,
-      "balanceBaseUpdatedAt": "2026-11-23T21:03:08.779Z"
+      "balanceBaseUpdatedAt": "2026-12-02T20:38:35.452Z"
     },
     {
       "name": "Binance ($)",
@@ -111,17 +111,17 @@
       "color": "#F59E0B",
       "icon": "Coins",
       "id": "acc-6",
-      "currentBalance": 1636.75,
+      "currentBalance": 1361.68,
       "digitalUsdBalance": 0,
       "initialDigitalUsdBalance": 0,
       "physicalUsdBalance": 0,
       "initialPhysicalUsdBalance": 0,
       "createdAt": "1970-01-01T00:00:00.000Z",
-      "updatedAt": "2026-11-23T21:03:08.779Z",
-      "balanceBaseVes": 1495.91,
+      "updatedAt": "2026-12-02T20:38:35.452Z",
+      "balanceBaseVes": 1220.84,
       "balanceBaseDigitalUsd": 0,
       "balanceBasePhysicalUsd": 0,
-      "balanceBaseUpdatedAt": "2026-11-23T21:03:08.779Z"
+      "balanceBaseUpdatedAt": "2026-12-02T20:38:35.452Z"
     },
     {
       "name": "Efectivo ($)",
@@ -159,8 +159,8 @@
       "date": "2026-11-23T21:00:00.000Z",
       "note": "Complemento arreglo laptop genesis",
       "createdAt": "2026-11-23T21:03:08.778Z",
-      "accountBalanceBefore": 30759.49,
-      "accountBalanceAfter": 49135.49,
+      "accountBalanceBefore": 82126.58,
+      "accountBalanceAfter": 100502.58,
       "updatedAt": "2026-11-23T21:03:08.778Z"
     },
     {
@@ -177,8 +177,8 @@
       "date": "2026-11-23T20:43:00.000Z",
       "note": "pasaje",
       "createdAt": "2026-11-23T20:43:53.921Z",
-      "accountBalanceBefore": 1595.07,
-      "accountBalanceAfter": 1335.43,
+      "accountBalanceBefore": 879.51,
+      "accountBalanceAfter": 619.87,
       "updatedAt": "2026-11-23T20:43:53.921Z"
     },
     {
@@ -194,8 +194,8 @@
       "date": "2026-11-23T20:37:00.000Z",
       "note": "Compra audifonos KQZ",
       "createdAt": "2026-11-23T20:38:38.193Z",
-      "accountBalanceBefore": 1648.75,
-      "accountBalanceAfter": 1636.75,
+      "accountBalanceBefore": 1373.68,
+      "accountBalanceAfter": 1361.68,
       "updatedAt": "2026-11-23T20:38:38.193Z"
     },
     {
@@ -212,8 +212,8 @@
       "date": "2026-11-20T20:53:00.000Z",
       "note": "Uñas y salida Okii Andrea",
       "createdAt": "2026-11-23T21:00:05.902Z",
-      "accountBalanceBefore": 50235.56,
-      "accountBalanceAfter": 30759.49,
+      "accountBalanceBefore": 101602.65,
+      "accountBalanceAfter": 82126.58,
       "updatedAt": "2026-11-23T21:00:05.902Z"
     },
     {
@@ -230,8 +230,8 @@
       "date": "2026-11-20T20:52:00.000Z",
       "note": "Menudeo 50$",
       "createdAt": "2026-11-23T20:53:34.230Z",
-      "accountBalanceBefore": 96726.05,
-      "accountBalanceAfter": 50235.56,
+      "accountBalanceBefore": 148093.14,
+      "accountBalanceAfter": 101602.65,
       "updatedAt": "2026-11-23T20:53:34.230Z"
     },
     {
@@ -248,8 +248,8 @@
       "date": "2026-11-18T04:28:00.000Z",
       "note": "Actualización cuentas",
       "createdAt": "2026-11-18T04:29:12.944Z",
-      "accountBalanceBefore": 34.31,
-      "accountBalanceAfter": 84.31,
+      "accountBalanceBefore": 100.31,
+      "accountBalanceAfter": 150.31,
       "updatedAt": "2026-11-18T04:29:12.945Z"
     },
     {
@@ -266,8 +266,8 @@
       "date": "2026-11-18T04:27:00.000Z",
       "note": "Actualización cuentas",
       "createdAt": "2026-11-18T04:28:44.025Z",
-      "accountBalanceBefore": 633.99,
-      "accountBalanceAfter": 402.89,
+      "accountBalanceBefore": 531.32,
+      "accountBalanceAfter": 300.22,
       "updatedAt": "2026-11-18T04:28:44.026Z"
     },
     {
@@ -284,8 +284,8 @@
       "date": "2026-11-18T04:25:00.000Z",
       "note": "Actualización cuentas",
       "createdAt": "2026-11-18T04:27:42.134Z",
-      "accountBalanceBefore": 105241.16,
-      "accountBalanceAfter": 96726.05,
+      "accountBalanceBefore": 156608.25,
+      "accountBalanceAfter": 148093.14,
       "updatedAt": "2026-11-18T04:27:42.136Z"
     },
     {
@@ -302,8 +302,8 @@
       "date": "2026-11-18T04:24:00.000Z",
       "note": "Actualización cuentas",
       "createdAt": "2026-11-18T04:25:42.254Z",
-      "accountBalanceBefore": 300058.26,
-      "accountBalanceAfter": 1595.07,
+      "accountBalanceBefore": 299342.7,
+      "accountBalanceAfter": 879.51,
       "updatedAt": "2026-11-18T04:25:42.255Z"
     },
     {
@@ -337,8 +337,8 @@
       "date": "2026-11-18T04:14:00.000Z",
       "note": "Actualización cuentas",
       "createdAt": "2026-11-18T04:15:03.691Z",
-      "accountBalanceBefore": 1019.28,
-      "accountBalanceAfter": 1648.75,
+      "accountBalanceBefore": 744.21,
+      "accountBalanceAfter": 1373.68,
       "updatedAt": "2026-11-18T04:15:03.692Z"
     },
     {
@@ -372,8 +372,8 @@
       "date": "2026-11-12T21:02:00.000Z",
       "note": "Compra productos de cabello farmatodo",
       "createdAt": "2026-11-12T21:03:42.711Z",
-      "accountBalanceBefore": 305475.27,
-      "accountBalanceAfter": 300058.26,
+      "accountBalanceBefore": 304759.71,
+      "accountBalanceAfter": 299342.7,
       "updatedAt": "2026-11-12T21:03:42.712Z"
     },
     {
@@ -389,8 +389,8 @@
       "date": "2026-11-12T20:51:00.000Z",
       "note": "Reparación iPhone 13 corneta Jesús Flores",
       "createdAt": "2026-11-12T20:52:13.498Z",
-      "accountBalanceBefore": 1044.28,
-      "accountBalanceAfter": 1019.28,
+      "accountBalanceBefore": 769.21,
+      "accountBalanceAfter": 744.21,
       "updatedAt": "2026-11-12T20:52:13.498Z"
     },
     {
@@ -406,8 +406,8 @@
       "date": "2026-11-12T20:51:00.000Z",
       "note": "Compra router casa",
       "createdAt": "2026-11-12T20:51:44.144Z",
-      "accountBalanceBefore": 1074.28,
-      "accountBalanceAfter": 1044.28,
+      "accountBalanceBefore": 799.21,
+      "accountBalanceAfter": 769.21,
       "updatedAt": "2026-11-12T20:51:44.145Z"
     },
     {
@@ -423,8 +423,8 @@
       "date": "2026-11-12T20:01:00.000Z",
       "note": "Pago cable y forro Roberto",
       "createdAt": "2026-11-12T21:01:30.320Z",
-      "accountBalanceBefore": 1059.28,
-      "accountBalanceAfter": 1074.28,
+      "accountBalanceBefore": 784.21,
+      "accountBalanceAfter": 799.21,
       "updatedAt": "2026-11-12T21:01:30.320Z"
     },
     {
@@ -440,8 +440,8 @@
       "date": "2026-11-12T19:59:00.000Z",
       "note": "Abono Joan",
       "createdAt": "2026-11-12T21:00:22.019Z",
-      "accountBalanceBefore": 1044.28,
-      "accountBalanceAfter": 1059.28,
+      "accountBalanceBefore": 769.21,
+      "accountBalanceAfter": 784.21,
       "updatedAt": "2026-11-12T21:00:22.021Z"
     },
     {
@@ -458,8 +458,8 @@
       "date": "2026-11-12T19:58:00.000Z",
       "note": "Cambio USDT a efectivo Gabriel",
       "createdAt": "2026-11-12T20:59:22.897Z",
-      "accountBalanceBefore": 1444.28,
-      "accountBalanceAfter": 1044.28,
+      "accountBalanceBefore": 1169.21,
+      "accountBalanceAfter": 769.21,
       "toAccountBalanceBefore": 1373,
       "toAccountBalanceAfter": 1773,
       "updatedAt": "2026-11-12T20:59:22.898Z"
@@ -478,8 +478,8 @@
       "date": "2026-11-12T19:50:00.000Z",
       "note": "Pan diplomado UNEFA",
       "createdAt": "2026-11-12T20:50:57.567Z",
-      "accountBalanceBefore": 307975.27,
-      "accountBalanceAfter": 305475.27,
+      "accountBalanceBefore": 307259.71,
+      "accountBalanceAfter": 304759.71,
       "updatedAt": "2026-11-12T20:50:57.567Z"
     },
     {
@@ -499,8 +499,8 @@
       "date": "2026-11-12T19:49:00.000Z",
       "note": "Compra de divisas BCV: $20.00 USD @ 1003.63 Bs/$ hacia Efectivo ($)",
       "createdAt": "2026-11-12T17:58:16.720Z",
-      "accountBalanceBefore": 328228.39,
-      "accountBalanceAfter": 307975.27,
+      "accountBalanceBefore": 327512.83,
+      "accountBalanceAfter": 307259.71,
       "toAccountBalanceBefore": 1350.78,
       "toAccountBalanceAfter": 1373,
       "updatedAt": "2026-11-13T15:13:10.008Z"
@@ -519,8 +519,8 @@
       "date": "2026-11-12T18:53:00.000Z",
       "note": "Reparación audífonos Vultur",
       "createdAt": "2026-11-12T20:53:56.952Z",
-      "accountBalanceBefore": 100718.92,
-      "accountBalanceAfter": 105241.16,
+      "accountBalanceBefore": 152086.01,
+      "accountBalanceAfter": 156608.25,
       "updatedAt": "2026-11-12T20:53:56.953Z"
     },
     {
@@ -537,8 +537,8 @@
       "date": "2026-11-12T17:48:00.000Z",
       "note": "Condominio septiembre local",
       "createdAt": "2026-11-12T20:48:49.881Z",
-      "accountBalanceBefore": 349374.33,
-      "accountBalanceAfter": 328228.39,
+      "accountBalanceBefore": 348658.77,
+      "accountBalanceAfter": 327512.83,
       "updatedAt": "2026-11-12T20:48:49.882Z"
     },
     {
@@ -555,8 +555,8 @@
       "date": "2026-11-12T17:47:00.000Z",
       "note": "Mantequilla de mani",
       "createdAt": "2026-11-12T20:47:42.429Z",
-      "accountBalanceBefore": 355724.45,
-      "accountBalanceAfter": 349374.33,
+      "accountBalanceBefore": 355008.89,
+      "accountBalanceAfter": 348658.77,
       "updatedAt": "2026-11-12T20:47:42.430Z"
     },
     {
@@ -573,8 +573,8 @@
       "date": "2026-11-12T17:45:00.000Z",
       "note": "Préstamo: Préstamo retiro de zapatos",
       "createdAt": "2026-11-12T20:46:22.475Z",
-      "accountBalanceBefore": 385724.45,
-      "accountBalanceAfter": 355724.45,
+      "accountBalanceBefore": 385008.89,
+      "accountBalanceAfter": 355008.89,
       "updatedAt": "2026-11-12T20:46:22.476Z"
     },
     {
@@ -591,8 +591,8 @@
       "date": "2026-11-12T15:11:00.000Z",
       "note": "Complemento compra casa",
       "createdAt": "2026-11-12T15:16:02.927Z",
-      "accountBalanceBefore": 415724.45,
-      "accountBalanceAfter": 385724.45,
+      "accountBalanceBefore": 415008.89,
+      "accountBalanceAfter": 385008.89,
       "updatedAt": "2026-11-12T15:16:02.927Z"
     },
     {
@@ -609,8 +609,8 @@
       "date": "2026-11-12T15:09:00.000Z",
       "note": "Recarga Movistar",
       "createdAt": "2026-11-12T15:10:12.850Z",
-      "accountBalanceBefore": 416724.45,
-      "accountBalanceAfter": 415724.45,
+      "accountBalanceBefore": 416008.89,
+      "accountBalanceAfter": 415008.89,
       "updatedAt": "2026-11-12T15:10:12.850Z"
     },
     {
@@ -626,8 +626,8 @@
       "categoryColor": "#64748B",
       "date": "2026-11-12T13:09:00.000Z",
       "createdAt": "2026-11-12T15:09:20.793Z",
-      "accountBalanceBefore": 416968.45,
-      "accountBalanceAfter": 416724.45,
+      "accountBalanceBefore": 416252.89,
+      "accountBalanceAfter": 416008.89,
       "updatedAt": "2026-11-12T15:09:39.850Z"
     },
     {
@@ -644,8 +644,8 @@
       "date": "2026-11-12T12:55:00.000Z",
       "note": "Comision Banco",
       "createdAt": "2026-11-12T14:55:57.517Z",
-      "accountBalanceBefore": 100732.92,
-      "accountBalanceAfter": 100718.92,
+      "accountBalanceBefore": 152100.01,
+      "accountBalanceAfter": 152086.01,
       "updatedAt": "2026-11-12T14:55:57.518Z"
     },
     {
@@ -662,8 +662,8 @@
       "date": "2026-11-12T12:53:00.000Z",
       "note": "Comisión transferencia / Pago móvil (0,30% • Mín. Bs. 14,00) - Transferencia compra dolares",
       "createdAt": "2026-11-12T14:53:38.632Z",
-      "accountBalanceBefore": 100878.92,
-      "accountBalanceAfter": 100732.92,
+      "accountBalanceBefore": 152246.01,
+      "accountBalanceAfter": 152100.01,
       "updatedAt": "2026-11-12T14:53:38.622Z"
     },
     {
@@ -684,10 +684,10 @@
       "date": "2026-11-12T12:53:00.000Z",
       "note": "Transferencia compra dolares",
       "createdAt": "2026-11-12T14:53:38.618Z",
-      "accountBalanceBefore": 148878.92,
-      "accountBalanceAfter": 100878.92,
-      "toAccountBalanceBefore": 368968.45,
-      "toAccountBalanceAfter": 416968.45,
+      "accountBalanceBefore": 200246.01,
+      "accountBalanceAfter": 152246.01,
+      "toAccountBalanceBefore": 368252.89,
+      "toAccountBalanceAfter": 416252.89,
       "updatedAt": "2026-11-12T14:53:38.619Z"
     },
     {
@@ -704,8 +704,8 @@
       "date": "2026-11-11T23:07:00.000Z",
       "note": "Cashea pintura casa",
       "createdAt": "2026-11-12T15:08:50.831Z",
-      "accountBalanceBefore": 375162.56,
-      "accountBalanceAfter": 368968.45,
+      "accountBalanceBefore": 374447,
+      "accountBalanceAfter": 368252.89,
       "updatedAt": "2026-11-12T15:08:50.831Z"
     },
     {
@@ -722,8 +722,8 @@
       "date": "2026-11-11T23:06:00.000Z",
       "note": "Cashea zapatos Mama",
       "createdAt": "2026-11-12T15:07:18.776Z",
-      "accountBalanceBefore": 390183.51,
-      "accountBalanceAfter": 375162.56,
+      "accountBalanceBefore": 389467.95,
+      "accountBalanceAfter": 374447,
       "updatedAt": "2026-11-12T15:07:18.777Z"
     },
     {
@@ -739,8 +739,8 @@
       "categoryColor": "#64748B",
       "date": "2026-11-11T22:05:00.000Z",
       "createdAt": "2026-11-12T15:05:57.932Z",
-      "accountBalanceBefore": 390901.51,
-      "accountBalanceAfter": 390183.51,
+      "accountBalanceBefore": 390185.95,
+      "accountBalanceAfter": 389467.95,
       "updatedAt": "2026-11-12T15:06:10.390Z"
     },
     {
@@ -757,8 +757,8 @@
       "date": "2026-11-11T21:03:00.000Z",
       "note": "Mercado casa Suraki y Sujer",
       "createdAt": "2026-11-12T15:04:06.690Z",
-      "accountBalanceBefore": 437845.82,
-      "accountBalanceAfter": 390901.51,
+      "accountBalanceBefore": 437130.26,
+      "accountBalanceAfter": 390185.95,
       "updatedAt": "2026-11-12T15:05:08.123Z"
     },
     {
@@ -775,8 +775,8 @@
       "date": "2026-11-11T21:01:00.000Z",
       "note": "Cambio 10usdt a $ anggela",
       "createdAt": "2026-11-12T21:02:26.358Z",
-      "accountBalanceBefore": 1454.28,
-      "accountBalanceAfter": 1444.28,
+      "accountBalanceBefore": 1179.21,
+      "accountBalanceAfter": 1169.21,
       "toAccountBalanceBefore": 1340.78,
       "toAccountBalanceAfter": 1350.78,
       "updatedAt": "2026-11-12T21:02:26.359Z"
@@ -795,8 +795,8 @@
       "date": "2026-11-11T20:00:00.000Z",
       "note": "Retiro baterias MiniUps Zoom",
       "createdAt": "2026-11-12T15:01:58.839Z",
-      "accountBalanceBefore": 439514.43,
-      "accountBalanceAfter": 437845.82,
+      "accountBalanceBefore": 438798.87,
+      "accountBalanceAfter": 437130.26,
       "updatedAt": "2026-11-12T15:01:58.839Z"
     },
     {
@@ -812,8 +812,8 @@
       "categoryColor": "#64748B",
       "date": "2026-11-11T15:00:00.000Z",
       "createdAt": "2026-11-12T15:00:27.335Z",
-      "accountBalanceBefore": 439758.43,
-      "accountBalanceAfter": 439514.43,
+      "accountBalanceBefore": 439042.87,
+      "accountBalanceAfter": 438798.87,
       "updatedAt": "2026-11-12T15:00:45.872Z"
     },
     {
@@ -830,8 +830,8 @@
       "date": "2026-11-11T14:59:00.000Z",
       "note": "San Vultur",
       "createdAt": "2026-11-13T14:51:19.296Z",
-      "accountBalanceBefore": 529920.18,
-      "accountBalanceAfter": 439758.43,
+      "accountBalanceBefore": 529204.62,
+      "accountBalanceAfter": 439042.87,
       "updatedAt": "2026-11-13T15:09:49.988Z"
     },
     {
@@ -848,8 +848,8 @@
       "date": "2026-11-11T14:58:00.000Z",
       "note": "Bono Corresponsabilidad Vultur",
       "createdAt": "2026-11-12T14:59:54.150Z",
-      "accountBalanceBefore": 112090.18,
-      "accountBalanceAfter": 529920.18,
+      "accountBalanceBefore": 111374.62,
+      "accountBalanceAfter": 529204.62,
       "updatedAt": "2026-11-12T14:59:54.150Z"
     },
     {
@@ -866,8 +866,8 @@
       "date": "2026-11-11T02:07:00.000Z",
       "note": "Compra glicinato, 3 noxpirin y cajita",
       "createdAt": "2026-11-11T03:08:11.769Z",
-      "accountBalanceBefore": 162390.57,
-      "accountBalanceAfter": 148878.92,
+      "accountBalanceBefore": 213757.66,
+      "accountBalanceAfter": 200246.01,
       "updatedAt": "2026-11-12T14:52:11.068Z"
     },
     {
@@ -887,10 +887,10 @@
       "date": "2026-11-11T01:05:00.000Z",
       "note": "Venta P2P Binance: $140 USD @ 1071.7404 Bs/$ hacia Banco Provincial (BBVA)",
       "createdAt": "2026-11-11T03:07:07.099Z",
-      "accountBalanceBefore": 1594.28,
-      "accountBalanceAfter": 1454.28,
-      "toAccountBalanceBefore": 12346.91,
-      "toAccountBalanceAfter": 162390.57,
+      "accountBalanceBefore": 1319.21,
+      "accountBalanceAfter": 1179.21,
+      "toAccountBalanceBefore": 63714,
+      "toAccountBalanceAfter": 213757.66,
       "updatedAt": "2026-11-11T03:07:07.100Z"
     },
     {
@@ -907,8 +907,8 @@
       "date": "2026-11-10T23:10:00.000Z",
       "note": "Pasaje gym",
       "createdAt": "2026-11-11T03:10:24.353Z",
-      "accountBalanceBefore": 112334.18,
-      "accountBalanceAfter": 112090.18,
+      "accountBalanceBefore": 111618.62,
+      "accountBalanceAfter": 111374.62,
       "updatedAt": "2026-11-11T03:10:24.354Z"
     },
     {
@@ -924,8 +924,8 @@
       "categoryColor": "#10B981",
       "date": "2026-11-10T21:11:00.000Z",
       "createdAt": "2026-11-11T03:12:14.491Z",
-      "accountBalanceBefore": 112189.53,
-      "accountBalanceAfter": 112334.18,
+      "accountBalanceBefore": 111473.97,
+      "accountBalanceAfter": 111618.62,
       "updatedAt": "2026-11-12T14:59:02.014Z"
     },
     {
@@ -946,10 +946,10 @@
       "date": "2026-11-10T18:59:00.000Z",
       "note": "Compra de divisas BCV: $95.00 USD @ 897.54 Bs/$ hacia Banco Provincial (BBVA) ($ Digitales)",
       "createdAt": "2026-11-11T03:02:35.580Z",
-      "accountBalanceBefore": 97613.21,
-      "accountBalanceAfter": 12346.91,
-      "toAccountBalanceBefore": 539.17,
-      "toAccountBalanceAfter": 633.99,
+      "accountBalanceBefore": 148980.3,
+      "accountBalanceAfter": 63714,
+      "toAccountBalanceBefore": 436.5,
+      "toAccountBalanceAfter": 531.32,
       "updatedAt": "2026-11-11T03:04:04.520Z"
     },
     {
@@ -967,8 +967,8 @@
       "note": "Pasajes Mama",
       "createdAt": "2026-11-10T15:57:11.119Z",
       "updatedAt": "2026-11-10T16:15:28.728Z",
-      "accountBalanceBefore": 112689.53,
-      "accountBalanceAfter": 112189.53
+      "accountBalanceBefore": 111973.97,
+      "accountBalanceAfter": 111473.97
     },
     {
       "id": "tx-1794326216462-iwwrv",
@@ -985,8 +985,8 @@
       "note": "Comisión transferencia / Pago móvil (0,30% • Mín. Bs. 14,00) - Transferencia a Banco de Venezuela",
       "createdAt": "2026-11-10T15:56:56.462Z",
       "updatedAt": "2026-11-10T15:56:56.453Z",
-      "accountBalanceBefore": 97627.21,
-      "accountBalanceAfter": 97613.21
+      "accountBalanceBefore": 148994.3,
+      "accountBalanceAfter": 148980.3
     },
     {
       "id": "tx-1794326216449-kje6w",
@@ -1006,10 +1006,10 @@
       "date": "2026-11-10T15:56:00.000Z",
       "createdAt": "2026-11-10T15:56:56.449Z",
       "updatedAt": "2026-11-10T15:56:56.450Z",
-      "accountBalanceBefore": 99627.21,
-      "accountBalanceAfter": 97627.21,
-      "toAccountBalanceBefore": 110689.53,
-      "toAccountBalanceAfter": 112689.53
+      "accountBalanceBefore": 150994.3,
+      "accountBalanceAfter": 148994.3,
+      "toAccountBalanceBefore": 109973.97,
+      "toAccountBalanceAfter": 111973.97
     },
     {
       "id": "tx-1794326321507-rtkwm",
@@ -1026,8 +1026,8 @@
       "note": "Salida Cumpleaños Laura",
       "createdAt": "2026-11-10T15:58:41.507Z",
       "updatedAt": "2026-11-10T16:13:06.163Z",
-      "accountBalanceBefore": 107675.28,
-      "accountBalanceAfter": 99627.21
+      "accountBalanceBefore": 159042.37,
+      "accountBalanceAfter": 150994.3
     },
     {
       "id": "tx-1794323668413-pxhgb",
@@ -1047,10 +1047,10 @@
       "note": "Cambio Compra Provincial 100$",
       "createdAt": "2026-11-10T15:14:28.413Z",
       "updatedAt": "2026-11-10T15:14:28.413Z",
-      "accountBalanceBefore": 1694.28,
-      "accountBalanceAfter": 1594.28,
-      "toAccountBalanceBefore": 2288.45,
-      "toAccountBalanceAfter": 107675.28
+      "accountBalanceBefore": 1419.21,
+      "accountBalanceAfter": 1319.21,
+      "toAccountBalanceBefore": 53655.54,
+      "toAccountBalanceAfter": 159042.37
     },
     {
       "id": "tx-1794366155598-1rehz",
@@ -1066,8 +1066,8 @@
       "date": "2026-11-10T14:57:00.000Z",
       "note": "Comisión bancaria (0.5%) por compra de divisas BCV (Banco Provincial (BBVA))",
       "createdAt": "2026-11-11T03:02:35.598Z",
-      "accountBalanceBefore": 2714.62,
-      "accountBalanceAfter": 2288.45,
+      "accountBalanceBefore": 54081.71,
+      "accountBalanceAfter": 53655.54,
       "updatedAt": "2026-11-11T03:02:35.586Z"
     },
     {
@@ -1085,8 +1085,8 @@
       "note": "Compra dona",
       "createdAt": "2026-11-09T22:30:21.735Z",
       "updatedAt": "2026-11-09T22:30:21.735Z",
-      "accountBalanceBefore": 4195.62,
-      "accountBalanceAfter": 2714.62
+      "accountBalanceBefore": 55562.71,
+      "accountBalanceAfter": 54081.71
     },
     {
       "id": "tx-1794262850560-k7olo",
@@ -1102,8 +1102,8 @@
       "date": "2026-11-09T22:19:00.000Z",
       "createdAt": "2026-11-09T22:20:50.560Z",
       "updatedAt": "2026-11-09T22:20:50.561Z",
-      "accountBalanceBefore": 439.17,
-      "accountBalanceAfter": 539.17
+      "accountBalanceBefore": 336.5,
+      "accountBalanceAfter": 436.5
     },
     {
       "id": "tx-1794262591062-kicqv",
@@ -1120,8 +1120,8 @@
       "note": "Compra 100$ electrónicos provincial",
       "createdAt": "2026-11-09T22:16:31.062Z",
       "updatedAt": "2026-11-09T22:16:31.063Z",
-      "accountBalanceBefore": 94401.22,
-      "accountBalanceAfter": 4195.62
+      "accountBalanceBefore": 145768.31,
+      "accountBalanceAfter": 55562.71
     },
     {
       "id": "tx-1794262535325-yo1us",
@@ -1138,8 +1138,8 @@
       "note": "Cambio 70usdt y 20$ abuela Marcela",
       "createdAt": "2026-11-09T22:15:35.325Z",
       "updatedAt": "2026-11-09T22:15:35.326Z",
-      "accountBalanceBefore": 2977.7,
-      "accountBalanceAfter": 94401.22
+      "accountBalanceBefore": 54344.79,
+      "accountBalanceAfter": 145768.31
     },
     {
       "id": "tx-1794255534254-vyu5c",
@@ -1156,8 +1156,8 @@
       "note": "Comisión transferencia / Pago móvil (0,30% • Mín. Bs. 14,00) - Pago comisiones BNC",
       "createdAt": "2026-11-09T20:18:54.254Z",
       "updatedAt": "2026-11-09T20:18:54.244Z",
-      "accountBalanceBefore": 661.66,
-      "accountBalanceAfter": 647.66
+      "accountBalanceBefore": 43.99,
+      "accountBalanceAfter": 29.99
     },
     {
       "id": "tx-1794255534241-x8j1f",
@@ -1178,8 +1178,8 @@
       "note": "Pago comisiones BNC",
       "createdAt": "2026-11-09T20:18:54.241Z",
       "updatedAt": "2026-11-09T20:18:54.242Z",
-      "accountBalanceBefore": 1361.66,
-      "accountBalanceAfter": 661.66,
+      "accountBalanceBefore": 743.99,
+      "accountBalanceAfter": 43.99,
       "toAccountBalanceBefore": -426.3,
       "toAccountBalanceAfter": 273.7
     },
@@ -1199,8 +1199,8 @@
       "note": "Pago realizado por deuda propia: Prestamo Cumpleaños Laura (8.022,00 Bs (Tasa BCV 899.2705 Bs/$)) - Pago prestamo yogurt",
       "createdAt": "2026-11-10T15:55:42.868Z",
       "updatedAt": "2026-11-10T15:55:42.868Z",
-      "accountBalanceBefore": 10999.7,
-      "accountBalanceAfter": 2977.7
+      "accountBalanceBefore": 62366.79,
+      "accountBalanceAfter": 54344.79
     },
     {
       "id": "tx-debt-1794326039861",
@@ -1254,8 +1254,8 @@
       "note": "Comisión transferencia / Pago móvil (0,30% • Mín. Bs. 14,00) - Mantenimiento BNC",
       "createdAt": "2026-11-09T18:55:24.350Z",
       "updatedAt": "2026-11-09T18:55:24.340Z",
-      "accountBalanceBefore": 52.31,
-      "accountBalanceAfter": 38.31
+      "accountBalanceBefore": 157.95,
+      "accountBalanceAfter": 143.95
     },
     {
       "id": "tx-1794250524339-53qp6",
@@ -1276,8 +1276,8 @@
       "note": "Mantenimiento BNC",
       "createdAt": "2026-11-09T18:55:24.339Z",
       "updatedAt": "2026-11-09T18:55:24.339Z",
-      "accountBalanceBefore": 102.31,
-      "accountBalanceAfter": 52.31,
+      "accountBalanceBefore": 207.95,
+      "accountBalanceAfter": 157.95,
       "toAccountBalanceBefore": 0,
       "toAccountBalanceAfter": 50
     },
@@ -1295,8 +1295,8 @@
       "note": "Pago Claude Papa",
       "createdAt": "2026-11-09T18:51:25.592Z",
       "updatedAt": "2026-11-09T18:51:25.592Z",
-      "accountBalanceBefore": 1714.48,
-      "accountBalanceAfter": 1694.28
+      "accountBalanceBefore": 1439.41,
+      "accountBalanceAfter": 1419.21
     },
     {
       "id": "tx-1794250254276-rgd16",
@@ -1312,8 +1312,8 @@
       "note": "Venta USDT para comprar $ Provincial",
       "createdAt": "2026-11-09T18:50:54.276Z",
       "updatedAt": "2026-11-09T18:50:54.277Z",
-      "accountBalanceBefore": 1784.48,
-      "accountBalanceAfter": 1714.48
+      "accountBalanceBefore": 1509.41,
+      "accountBalanceAfter": 1439.41
     },
     {
       "id": "tx-1794263983976-bvcgt",
@@ -1330,8 +1330,8 @@
       "note": "Comisión transferencia / Pago móvil (0,30% • Mín. Bs. 14,00) - Comisiones BNC",
       "createdAt": "2026-11-09T22:39:43.976Z",
       "updatedAt": "2026-11-09T22:39:43.967Z",
-      "accountBalanceBefore": 1375.66,
-      "accountBalanceAfter": 1361.66
+      "accountBalanceBefore": 757.99,
+      "accountBalanceAfter": 743.99
     },
     {
       "id": "tx-1794263983962-d3yv9",
@@ -1352,8 +1352,8 @@
       "note": "Comisiones BNC",
       "createdAt": "2026-11-09T22:39:43.962Z",
       "updatedAt": "2026-11-09T22:39:43.963Z",
-      "accountBalanceBefore": 2075.66,
-      "accountBalanceAfter": 1375.66,
+      "accountBalanceBefore": 1457.99,
+      "accountBalanceAfter": 757.99,
       "toAccountBalanceBefore": -700,
       "toAccountBalanceAfter": 0
     },
@@ -1372,8 +1372,8 @@
       "note": "Cervezas Cumpleaños Laura",
       "createdAt": "2026-11-09T22:10:11.011Z",
       "updatedAt": "2026-11-09T22:10:11.012Z",
-      "accountBalanceBefore": 18629.7,
-      "accountBalanceAfter": 10999.7
+      "accountBalanceBefore": 69996.79,
+      "accountBalanceAfter": 62366.79
     },
     {
       "id": "tx-1794262155981-4bmki",
@@ -1390,8 +1390,8 @@
       "note": "Préstamo yogurt mercantil",
       "createdAt": "2026-11-09T22:09:15.981Z",
       "updatedAt": "2026-11-09T22:09:15.982Z",
-      "accountBalanceBefore": 10629.7,
-      "accountBalanceAfter": 18629.7
+      "accountBalanceBefore": 61996.79,
+      "accountBalanceAfter": 69996.79
     },
     {
       "id": "tx-1794250120370-w2qen",
@@ -1407,8 +1407,8 @@
       "note": "Pago Samir cumpleaños Laura",
       "createdAt": "2026-11-09T18:48:40.370Z",
       "updatedAt": "2026-11-09T18:48:40.370Z",
-      "accountBalanceBefore": 1782.98,
-      "accountBalanceAfter": 1784.48
+      "accountBalanceBefore": 1507.91,
+      "accountBalanceAfter": 1509.41
     },
     {
       "id": "tx-1794247457208-ottzb",
@@ -1425,8 +1425,8 @@
       "note": "Hamburguesas Cumbre",
       "createdAt": "2026-11-09T18:04:17.208Z",
       "updatedAt": "2026-11-09T18:04:38.467Z",
-      "accountBalanceBefore": 50.3,
-      "accountBalanceAfter": 34.31
+      "accountBalanceBefore": 116.3,
+      "accountBalanceAfter": 100.31
     },
     {
       "id": "tx-1794247372263-bm00b",
@@ -1443,8 +1443,8 @@
       "note": "Recarga ridery",
       "createdAt": "2026-11-09T18:02:52.263Z",
       "updatedAt": "2026-11-09T18:03:11.993Z",
-      "accountBalanceBefore": 112933.38,
-      "accountBalanceAfter": 110689.53
+      "accountBalanceBefore": 112217.82,
+      "accountBalanceAfter": 109973.97
     },
     {
       "id": "tx-1794247307132-dwsnz",
@@ -1461,8 +1461,8 @@
       "note": "Recarga Movistar",
       "createdAt": "2026-11-09T18:01:47.132Z",
       "updatedAt": "2026-11-09T18:01:47.133Z",
-      "accountBalanceBefore": 113833.38,
-      "accountBalanceAfter": 112933.38
+      "accountBalanceBefore": 113117.82,
+      "accountBalanceAfter": 112217.82
     },
     {
       "id": "tx-1794247257070-3zx3k",
@@ -1479,8 +1479,8 @@
       "note": "Comisión transferencia / Pago móvil (0,30% • Mín. Bs. 14,00) - Pago ridery",
       "createdAt": "2026-11-09T18:00:57.070Z",
       "updatedAt": "2026-11-09T18:00:57.061Z",
-      "accountBalanceBefore": 116.31,
-      "accountBalanceAfter": 102.31
+      "accountBalanceBefore": 221.95,
+      "accountBalanceAfter": 207.95
     },
     {
       "id": "tx-1794247257057-eykhf",
@@ -1501,10 +1501,10 @@
       "note": "Pago ridery",
       "createdAt": "2026-11-09T18:00:57.057Z",
       "updatedAt": "2026-11-09T18:00:57.058Z",
-      "accountBalanceBefore": 3816.31,
-      "accountBalanceAfter": 116.31,
-      "toAccountBalanceBefore": 110133.38,
-      "toAccountBalanceAfter": 113833.38
+      "accountBalanceBefore": 3921.95,
+      "accountBalanceAfter": 221.95,
+      "toAccountBalanceBefore": 109417.82,
+      "toAccountBalanceAfter": 113117.82
     },
     {
       "id": "tx-1794263581762-1bdxn",
@@ -1521,8 +1521,8 @@
       "note": "Cambio en mercantil de USDT",
       "createdAt": "2026-11-09T22:33:01.763Z",
       "updatedAt": "2026-11-09T22:37:40.447Z",
-      "accountBalanceBefore": 5375.92,
-      "accountBalanceAfter": 10629.7
+      "accountBalanceBefore": 56743.01,
+      "accountBalanceAfter": 61996.79
     },
     {
       "id": "tx-1794262085517-cswh3",
@@ -1539,8 +1539,8 @@
       "note": "Pago reembolso envío baterías mini UPS",
       "createdAt": "2026-11-09T22:08:05.517Z",
       "updatedAt": "2026-11-09T22:08:05.518Z",
-      "accountBalanceBefore": 3715.92,
-      "accountBalanceAfter": 5375.92
+      "accountBalanceBefore": 55083.01,
+      "accountBalanceAfter": 56743.01
     },
     {
       "id": "tx-1794247119646-dldv2",
@@ -1557,8 +1557,8 @@
       "note": "Recarga Movistar",
       "createdAt": "2026-11-09T17:58:39.646Z",
       "updatedAt": "2026-11-09T17:58:39.646Z",
-      "accountBalanceBefore": 111033.38,
-      "accountBalanceAfter": 110133.38
+      "accountBalanceBefore": 110317.82,
+      "accountBalanceAfter": 109417.82
     },
     {
       "id": "tx-1794250071829-4jpqt",
@@ -1574,8 +1574,8 @@
       "note": "Compra Bateria Laptop Dell Andrea",
       "createdAt": "2026-11-09T18:47:51.829Z",
       "updatedAt": "2026-11-09T18:49:42.327Z",
-      "accountBalanceBefore": 1841.98,
-      "accountBalanceAfter": 1782.98
+      "accountBalanceBefore": 1566.91,
+      "accountBalanceAfter": 1507.91
     },
     {
       "id": "tx-1794250040601-tyxs1",
@@ -1591,8 +1591,8 @@
       "note": "Compra 2 Baterias Mini Ups",
       "createdAt": "2026-11-09T18:47:20.602Z",
       "updatedAt": "2026-11-09T18:47:20.602Z",
-      "accountBalanceBefore": 1857.98,
-      "accountBalanceAfter": 1841.98
+      "accountBalanceBefore": 1582.91,
+      "accountBalanceAfter": 1566.91
     },
     {
       "id": "tx-1794249972227-h7maz",
@@ -1609,8 +1609,8 @@
       "note": "Comisión bancaria (1.5%) por transferencia a Binance (Binance ($)) - Cambio cuenta binance",
       "createdAt": "2026-11-09T18:46:12.227Z",
       "updatedAt": "2026-11-09T18:46:12.212Z",
-      "accountBalanceBefore": 446.99,
-      "accountBalanceAfter": 439.17
+      "accountBalanceBefore": 344.32,
+      "accountBalanceAfter": 336.5
     },
     {
       "id": "tx-1794249972207-tn7ut",
@@ -1630,10 +1630,10 @@
       "note": "Cambio cuenta binance",
       "createdAt": "2026-11-09T18:46:12.207Z",
       "updatedAt": "2026-11-09T18:46:12.208Z",
-      "accountBalanceBefore": 968.49,
-      "accountBalanceAfter": 446.99,
-      "toAccountBalanceBefore": 1357.86,
-      "toAccountBalanceAfter": 1857.98
+      "accountBalanceBefore": 865.82,
+      "accountBalanceAfter": 344.32,
+      "toAccountBalanceBefore": 1082.79,
+      "toAccountBalanceAfter": 1582.91
     },
     {
       "id": "tx-debt-1793982029017",
@@ -1651,8 +1651,8 @@
       "note": "Abono de deuda por cobrar: Compra bolso - Reembolso provincial",
       "createdAt": "2026-11-06T16:20:29.017Z",
       "updatedAt": "2026-11-06T16:20:29.017Z",
-      "accountBalanceBefore": 931.49,
-      "accountBalanceAfter": 968.49
+      "accountBalanceBefore": 828.82,
+      "accountBalanceAfter": 865.82
     },
     {
       "id": "tx-1793986030299-fw5jp",
@@ -1669,8 +1669,8 @@
       "note": "Compra 50$ efectivo",
       "createdAt": "2026-11-06T17:27:10.299Z",
       "updatedAt": "2026-11-06T17:28:01.315Z",
-      "accountBalanceBefore": 0.3,
-      "accountBalanceAfter": 50.3
+      "accountBalanceBefore": 66.3,
+      "accountBalanceAfter": 116.3
     },
     {
       "id": "tx-1793981971750-r97j4",
@@ -1705,8 +1705,8 @@
       "note": "Compra mercado casa",
       "createdAt": "2026-11-06T16:18:41.473Z",
       "updatedAt": "2026-11-09T17:49:28.775Z",
-      "accountBalanceBefore": 55215.92,
-      "accountBalanceAfter": 3715.92
+      "accountBalanceBefore": 106583.01,
+      "accountBalanceAfter": 55083.01
     },
     {
       "id": "tx-1793981864588-zedta",
@@ -1723,8 +1723,8 @@
       "note": "Cambio compra 50$ binance",
       "createdAt": "2026-11-06T16:17:44.589Z",
       "updatedAt": "2026-11-06T16:17:44.589Z",
-      "accountBalanceBefore": 44088.62,
-      "accountBalanceAfter": 55215.92
+      "accountBalanceBefore": 95455.71,
+      "accountBalanceAfter": 106583.01
     },
     {
       "id": "tx-1793979604909-7r95w",
@@ -1741,8 +1741,8 @@
       "note": "Pago préstamo para compra 50$ provincial",
       "createdAt": "2026-11-06T15:40:04.909Z",
       "updatedAt": "2026-11-09T22:08:53.189Z",
-      "accountBalanceBefore": 67507.31,
-      "accountBalanceAfter": 3816.31
+      "accountBalanceBefore": 67612.95,
+      "accountBalanceAfter": 3921.95
     },
     {
       "id": "tx-1793979549553-r8sto",
@@ -1759,8 +1759,8 @@
       "note": "Cambio binance para compra 50$",
       "createdAt": "2026-11-06T15:39:09.553Z",
       "updatedAt": "2026-11-06T15:39:09.554Z",
-      "accountBalanceBefore": 1990.97,
-      "accountBalanceAfter": 67507.31
+      "accountBalanceBefore": 2096.61,
+      "accountBalanceAfter": 67612.95
     },
     {
       "id": "tx-1793979456550-p27ca",
@@ -1777,8 +1777,8 @@
       "note": "Comisión transferencia / Pago móvil (0,30% • Mín. Bs. 14,00) - Transferencia provincial",
       "createdAt": "2026-11-06T15:37:36.550Z",
       "updatedAt": "2026-11-06T15:37:36.540Z",
-      "accountBalanceBefore": 111047.38,
-      "accountBalanceAfter": 111033.38
+      "accountBalanceBefore": 110331.82,
+      "accountBalanceAfter": 110317.82
     },
     {
       "id": "tx-1793979456536-pueyy",
@@ -1799,10 +1799,10 @@
       "note": "Transferencia provincial",
       "createdAt": "2026-11-06T15:37:36.536Z",
       "updatedAt": "2026-11-09T22:35:22.616Z",
-      "accountBalanceBefore": 111516.38,
-      "accountBalanceAfter": 111047.38,
-      "toAccountBalanceBefore": 43619.62,
-      "toAccountBalanceAfter": 44088.62
+      "accountBalanceBefore": 110800.82,
+      "accountBalanceAfter": 110331.82,
+      "toAccountBalanceBefore": 94986.71,
+      "toAccountBalanceAfter": 95455.71
     },
     {
       "id": "tx-1793979286562-narns",
@@ -1819,8 +1819,8 @@
       "note": "Compra mantequilla de maní chocolate Joan",
       "createdAt": "2026-11-06T15:34:46.562Z",
       "updatedAt": "2026-11-06T15:34:46.563Z",
-      "accountBalanceBefore": 114218.74,
-      "accountBalanceAfter": 111516.38
+      "accountBalanceBefore": 113503.18,
+      "accountBalanceAfter": 110800.82
     },
     {
       "id": "tx-1793979049644-y2ag4",
@@ -1836,8 +1836,8 @@
       "note": "Cambio compra 50$ provincial",
       "createdAt": "2026-11-06T15:30:49.644Z",
       "updatedAt": "2026-11-06T15:31:19.806Z",
-      "accountBalanceBefore": 1422.86,
-      "accountBalanceAfter": 1357.86
+      "accountBalanceBefore": 1147.79,
+      "accountBalanceAfter": 1082.79
     },
     {
       "id": "tx-1793934737423-392cr",
@@ -1853,8 +1853,8 @@
       "note": "Compra forro s23 ultra leo",
       "createdAt": "2026-11-06T03:12:17.423Z",
       "updatedAt": "2026-11-06T03:12:17.424Z",
-      "accountBalanceBefore": 1425.36,
-      "accountBalanceAfter": 1422.86
+      "accountBalanceBefore": 1150.29,
+      "accountBalanceAfter": 1147.79
     },
     {
       "id": "tx-1793934709614-sus5x",
@@ -1870,8 +1870,8 @@
       "note": "Compra forro Roberto Vultur",
       "createdAt": "2026-11-06T03:11:49.614Z",
       "updatedAt": "2026-11-06T03:11:49.615Z",
-      "accountBalanceBefore": 1431.91,
-      "accountBalanceAfter": 1425.36
+      "accountBalanceBefore": 1156.84,
+      "accountBalanceAfter": 1150.29
     },
     {
       "id": "tx-1793934639025-l948j",
@@ -1887,8 +1887,8 @@
       "note": "Compra mouse Anmary Cinex",
       "createdAt": "2026-11-06T03:10:39.026Z",
       "updatedAt": "2026-11-06T15:28:15.851Z",
-      "accountBalanceBefore": 1442.91,
-      "accountBalanceAfter": 1431.91
+      "accountBalanceBefore": 1167.84,
+      "accountBalanceAfter": 1156.84
     },
     {
       "id": "tx-1793934553120-vsbjl",
@@ -1905,8 +1905,8 @@
       "note": "Perro feria de ciencias",
       "createdAt": "2026-11-06T03:09:13.121Z",
       "updatedAt": "2026-11-06T03:09:13.121Z",
-      "accountBalanceBefore": 45857.62,
-      "accountBalanceAfter": 43619.62
+      "accountBalanceBefore": 97224.71,
+      "accountBalanceAfter": 94986.71
     },
     {
       "id": "tx-1793934488237-dq60r",
@@ -1923,8 +1923,8 @@
       "note": "Recarga Movistar",
       "createdAt": "2026-11-06T03:08:08.237Z",
       "updatedAt": "2026-11-09T05:36:02.100Z",
-      "accountBalanceBefore": 115118.74,
-      "accountBalanceAfter": 114218.74
+      "accountBalanceBefore": 114403.18,
+      "accountBalanceAfter": 113503.18
     },
     {
       "id": "tx-1793978969946-swhj7",
@@ -1941,8 +1941,8 @@
       "note": "Complemento software Samsung A50",
       "createdAt": "2026-11-06T15:29:29.946Z",
       "updatedAt": "2026-11-06T15:29:29.946Z",
-      "accountBalanceBefore": 40.97,
-      "accountBalanceAfter": 1990.97
+      "accountBalanceBefore": 146.61,
+      "accountBalanceAfter": 2096.61
     },
     {
       "id": "tx-1793978942685-ek940",
@@ -1959,8 +1959,8 @@
       "note": "Software Samsung A50",
       "createdAt": "2026-11-06T15:29:02.685Z",
       "updatedAt": "2026-11-06T15:29:02.686Z",
-      "accountBalanceBefore": 38857.62,
-      "accountBalanceAfter": 45857.62
+      "accountBalanceBefore": 90224.71,
+      "accountBalanceAfter": 97224.71
     },
     {
       "id": "tx-1793806408107-3z0im",
@@ -1977,8 +1977,8 @@
       "note": "Compra 110$ digitales intervención 98253.90 bs+ 491.27bs",
       "createdAt": "2026-11-04T15:33:28.107Z",
       "updatedAt": "2026-11-04T19:46:17.460Z",
-      "accountBalanceBefore": 100820.83,
-      "accountBalanceAfter": 2075.66
+      "accountBalanceBefore": 100203.16,
+      "accountBalanceAfter": 1457.99
     },
     {
       "id": "tx-1793806208268-lfg3a",
@@ -1995,8 +1995,8 @@
       "note": "Transferencia 100.000bs Tesoro",
       "createdAt": "2026-11-04T15:30:08.268Z",
       "updatedAt": "2026-11-04T19:44:07.161Z",
-      "accountBalanceBefore": 39157.62,
-      "accountBalanceAfter": 38857.62
+      "accountBalanceBefore": 90524.71,
+      "accountBalanceAfter": 90224.71
     },
     {
       "id": "tx-1793806162788-rr1gz",
@@ -2017,10 +2017,10 @@
       "note": "Transferencia para compra de banco",
       "createdAt": "2026-11-04T15:29:22.788Z",
       "updatedAt": "2026-11-04T19:44:02.555Z",
-      "accountBalanceBefore": 139157.62,
-      "accountBalanceAfter": 39157.62,
-      "toAccountBalanceBefore": 820.83,
-      "toAccountBalanceAfter": 100820.83
+      "accountBalanceBefore": 190524.71,
+      "accountBalanceAfter": 90524.71,
+      "toAccountBalanceBefore": 203.16,
+      "toAccountBalanceAfter": 100203.16
     },
     {
       "id": "tx-1793806099179-5piay",
@@ -2037,8 +2037,8 @@
       "note": "Cambio venta 101usdt para compra banco",
       "createdAt": "2026-11-04T15:28:19.179Z",
       "updatedAt": "2026-11-04T19:44:02.555Z",
-      "accountBalanceBefore": 37511.04,
-      "accountBalanceAfter": 139157.62
+      "accountBalanceBefore": 88878.13,
+      "accountBalanceAfter": 190524.71
     },
     {
       "id": "tx-1793806004304-k4yu6",
@@ -2054,8 +2054,8 @@
       "note": "Cambio para compra de banco",
       "createdAt": "2026-11-04T15:26:44.304Z",
       "updatedAt": "2026-11-04T19:44:02.555Z",
-      "accountBalanceBefore": 1543.91,
-      "accountBalanceAfter": 1442.91
+      "accountBalanceBefore": 1268.84,
+      "accountBalanceAfter": 1167.84
     },
     {
       "id": "tx-1793807122804-6swqa",
@@ -2071,8 +2071,8 @@
       "note": "Venta Router Mercusys Mx60",
       "createdAt": "2026-11-04T15:45:22.804Z",
       "updatedAt": "2026-11-06T15:28:15.851Z",
-      "accountBalanceBefore": 1505.91,
-      "accountBalanceAfter": 1543.91
+      "accountBalanceBefore": 1230.84,
+      "accountBalanceAfter": 1268.84
     },
     {
       "id": "tx-1793807065002-3iwif",
@@ -2088,8 +2088,8 @@
       "note": "Prestamo chuy 20usdt",
       "createdAt": "2026-11-04T15:44:25.002Z",
       "updatedAt": "2026-11-09T22:08:53.189Z",
-      "accountBalanceBefore": 1525.91,
-      "accountBalanceAfter": 1505.91
+      "accountBalanceBefore": 1250.84,
+      "accountBalanceAfter": 1230.84
     },
     {
       "id": "tx-1793806954118-04b2y",
@@ -2105,8 +2105,8 @@
       "note": "Interes mes de Octubre Willy 300$",
       "createdAt": "2026-11-04T15:42:34.118Z",
       "updatedAt": "2026-11-04T15:42:34.119Z",
-      "accountBalanceBefore": 1495.91,
-      "accountBalanceAfter": 1525.91
+      "accountBalanceBefore": 1220.84,
+      "accountBalanceAfter": 1250.84
     }
   ],
   "debts": [
@@ -2751,6 +2751,299 @@
     }
   ],
   "auditLogs": [
+    {
+      "id": "audit-batch-acc-1796243915452",
+      "timestamp": "2026-12-02T20:38:35.452Z",
+      "entityType": "account_adjustment",
+      "action": "adjustment",
+      "title": "Ajuste general de saldos de cuentas",
+      "details": "Modificación de saldos o fondos en configuración de cuentas",
+      "entityId": "all-accounts",
+      "snapshotBefore": [
+        {
+          "id": "acc-1",
+          "name": "Banco de Venezuela",
+          "type": "bank_ves",
+          "currency": "VES",
+          "currentBalance": 1335.43,
+          "updatedAt": "2026-11-23T21:03:08.779Z",
+          "digitalUsdBalance": 0,
+          "physicalUsdBalance": 0,
+          "initialDigitalUsdBalance": 0,
+          "initialPhysicalUsdBalance": 0,
+          "balanceBaseVes": 115118.74,
+          "balanceBaseDigitalUsd": 0,
+          "balanceBasePhysicalUsd": 0,
+          "balanceBaseUpdatedAt": "2026-11-23T21:03:08.779Z"
+        },
+        {
+          "name": "Banco Provincial (BBVA)",
+          "type": "bank_ves",
+          "currency": "VES",
+          "initialBalance": 29489.04,
+          "digitalUsdBalance": 402.89,
+          "initialDigitalUsdBalance": 931.32,
+          "physicalUsdBalance": 84.31,
+          "initialPhysicalUsdBalance": 0.3,
+          "color": "#1D4ED8",
+          "icon": "Landmark",
+          "bankCode": "0108",
+          "id": "acc-2",
+          "currentBalance": 49135.49,
+          "createdAt": "1970-01-01T00:00:00.000Z",
+          "updatedAt": "2026-11-23T21:03:08.779Z",
+          "balanceBaseVes": 37511.04,
+          "balanceBaseDigitalUsd": 931.49,
+          "balanceBasePhysicalUsd": 0.3,
+          "balanceBaseUpdatedAt": "2026-11-23T21:03:08.779Z"
+        },
+        {
+          "name": "Banco Mercantil",
+          "type": "bank_ves",
+          "currency": "VES",
+          "initialBalance": 7.15,
+          "digitalUsdBalance": 0,
+          "initialDigitalUsdBalance": 0,
+          "physicalUsdBalance": 0,
+          "initialPhysicalUsdBalance": 0,
+          "color": "#0284C7",
+          "icon": "Building",
+          "bankCode": "0105",
+          "id": "acc-3",
+          "currentBalance": 38.31,
+          "createdAt": "1970-01-01T00:00:00.000Z",
+          "updatedAt": "2026-11-23T21:03:08.779Z",
+          "balanceBaseVes": 40.97,
+          "balanceBaseDigitalUsd": 0,
+          "balanceBasePhysicalUsd": 0,
+          "balanceBaseUpdatedAt": "2026-11-23T21:03:08.779Z"
+        },
+        {
+          "name": "Banco Nacional de Crédito (BNC)",
+          "type": "bank_ves",
+          "currency": "VES",
+          "initialBalance": 0,
+          "digitalUsdBalance": 2.63,
+          "initialDigitalUsdBalance": 2.63,
+          "physicalUsdBalance": 0,
+          "initialPhysicalUsdBalance": 0,
+          "color": "#047857",
+          "icon": "CreditCard",
+          "bankCode": "0191",
+          "id": "acc-4",
+          "currentBalance": 273.7,
+          "createdAt": "1970-01-01T00:00:00.000Z",
+          "updatedAt": "2026-11-23T21:03:08.779Z",
+          "balanceBaseVes": -700,
+          "balanceBaseDigitalUsd": 2.63,
+          "balanceBasePhysicalUsd": 0,
+          "balanceBaseUpdatedAt": "2026-11-23T21:03:08.779Z"
+        },
+        {
+          "name": "Banco del Tesoro",
+          "type": "bank_ves",
+          "currency": "VES",
+          "initialBalance": 106.83,
+          "digitalUsdBalance": 0.02,
+          "initialDigitalUsdBalance": 0,
+          "physicalUsdBalance": 0,
+          "initialPhysicalUsdBalance": 0,
+          "color": "#B45309",
+          "icon": "ShieldCheck",
+          "bankCode": "0163",
+          "id": "acc-5",
+          "currentBalance": 647.66,
+          "createdAt": "1970-01-01T00:00:00.000Z",
+          "updatedAt": "2026-11-23T21:03:08.779Z",
+          "balanceBaseVes": 820.83,
+          "balanceBaseDigitalUsd": 0,
+          "balanceBasePhysicalUsd": 0,
+          "balanceBaseUpdatedAt": "2026-11-23T21:03:08.779Z"
+        },
+        {
+          "name": "Binance ($)",
+          "type": "wallet_crypto",
+          "currency": "USD",
+          "initialBalance": 1493.63,
+          "color": "#F59E0B",
+          "icon": "Coins",
+          "id": "acc-6",
+          "currentBalance": 1636.75,
+          "digitalUsdBalance": 0,
+          "initialDigitalUsdBalance": 0,
+          "physicalUsdBalance": 0,
+          "initialPhysicalUsdBalance": 0,
+          "createdAt": "1970-01-01T00:00:00.000Z",
+          "updatedAt": "2026-11-23T21:03:08.779Z",
+          "balanceBaseVes": 1495.91,
+          "balanceBaseDigitalUsd": 0,
+          "balanceBasePhysicalUsd": 0,
+          "balanceBaseUpdatedAt": "2026-11-23T21:03:08.779Z"
+        },
+        {
+          "name": "Efectivo ($)",
+          "type": "cash_usd",
+          "currency": "USD",
+          "initialBalance": 1279,
+          "color": "#10B981",
+          "icon": "Banknote",
+          "id": "acc-7",
+          "currentBalance": 1933,
+          "digitalUsdBalance": 0,
+          "initialDigitalUsdBalance": 0,
+          "physicalUsdBalance": 0,
+          "initialPhysicalUsdBalance": 0,
+          "createdAt": "1970-01-01T00:00:00.000Z",
+          "updatedAt": "2026-12-02T20:34:59.075Z",
+          "balanceBaseVes": 1380.78,
+          "balanceBaseDigitalUsd": 0,
+          "balanceBasePhysicalUsd": 0,
+          "balanceBaseUpdatedAt": "2026-12-02T20:34:59.075Z"
+        }
+      ],
+      "snapshotAfter": [
+        {
+          "id": "acc-1",
+          "name": "Banco de Venezuela",
+          "type": "bank_ves",
+          "currency": "VES",
+          "currentBalance": 619.87,
+          "updatedAt": "2026-12-02T20:38:35.452Z",
+          "digitalUsdBalance": 0.18,
+          "physicalUsdBalance": 0,
+          "initialDigitalUsdBalance": 0.18,
+          "initialPhysicalUsdBalance": 0,
+          "balanceBaseVes": 114403.18,
+          "balanceBaseDigitalUsd": 0.18,
+          "balanceBasePhysicalUsd": 0,
+          "balanceBaseUpdatedAt": "2026-12-02T20:38:35.452Z"
+        },
+        {
+          "name": "Banco Provincial (BBVA)",
+          "type": "bank_ves",
+          "currency": "VES",
+          "initialBalance": 29489.04,
+          "digitalUsdBalance": 300.22,
+          "initialDigitalUsdBalance": 931.32,
+          "physicalUsdBalance": 150.31,
+          "initialPhysicalUsdBalance": 0.3,
+          "color": "#1D4ED8",
+          "icon": "Landmark",
+          "bankCode": "0108",
+          "id": "acc-2",
+          "currentBalance": 100502.58,
+          "createdAt": "1970-01-01T00:00:00.000Z",
+          "updatedAt": "2026-12-02T20:38:35.452Z",
+          "balanceBaseVes": 88878.13,
+          "balanceBaseDigitalUsd": 828.82,
+          "balanceBasePhysicalUsd": 66.3,
+          "balanceBaseUpdatedAt": "2026-12-02T20:38:35.452Z"
+        },
+        {
+          "name": "Banco Mercantil",
+          "type": "bank_ves",
+          "currency": "VES",
+          "initialBalance": 7.15,
+          "digitalUsdBalance": 0,
+          "initialDigitalUsdBalance": 0,
+          "physicalUsdBalance": 0,
+          "initialPhysicalUsdBalance": 0,
+          "color": "#0284C7",
+          "icon": "Building",
+          "bankCode": "0105",
+          "id": "acc-3",
+          "currentBalance": 143.95,
+          "createdAt": "1970-01-01T00:00:00.000Z",
+          "updatedAt": "2026-12-02T20:38:35.452Z",
+          "balanceBaseVes": 146.61,
+          "balanceBaseDigitalUsd": 0,
+          "balanceBasePhysicalUsd": 0,
+          "balanceBaseUpdatedAt": "2026-12-02T20:38:35.452Z"
+        },
+        {
+          "name": "Banco Nacional de Crédito (BNC)",
+          "type": "bank_ves",
+          "currency": "VES",
+          "initialBalance": 0,
+          "digitalUsdBalance": 2.63,
+          "initialDigitalUsdBalance": 2.63,
+          "physicalUsdBalance": 0,
+          "initialPhysicalUsdBalance": 0,
+          "color": "#047857",
+          "icon": "CreditCard",
+          "bankCode": "0191",
+          "id": "acc-4",
+          "currentBalance": 273.7,
+          "createdAt": "1970-01-01T00:00:00.000Z",
+          "updatedAt": "2026-11-23T21:03:08.779Z",
+          "balanceBaseVes": -700,
+          "balanceBaseDigitalUsd": 2.63,
+          "balanceBasePhysicalUsd": 0,
+          "balanceBaseUpdatedAt": "2026-11-23T21:03:08.779Z"
+        },
+        {
+          "name": "Banco del Tesoro",
+          "type": "bank_ves",
+          "currency": "VES",
+          "initialBalance": 106.83,
+          "digitalUsdBalance": 0.02,
+          "initialDigitalUsdBalance": 0.02,
+          "physicalUsdBalance": 0,
+          "initialPhysicalUsdBalance": 0,
+          "color": "#B45309",
+          "icon": "ShieldCheck",
+          "bankCode": "0163",
+          "id": "acc-5",
+          "currentBalance": 29.99,
+          "createdAt": "1970-01-01T00:00:00.000Z",
+          "updatedAt": "2026-12-02T20:38:35.452Z",
+          "balanceBaseVes": 203.16,
+          "balanceBaseDigitalUsd": 0,
+          "balanceBasePhysicalUsd": 0,
+          "balanceBaseUpdatedAt": "2026-12-02T20:38:35.452Z"
+        },
+        {
+          "name": "Binance ($)",
+          "type": "wallet_crypto",
+          "currency": "USD",
+          "initialBalance": 1493.63,
+          "color": "#F59E0B",
+          "icon": "Coins",
+          "id": "acc-6",
+          "currentBalance": 1361.68,
+          "digitalUsdBalance": 0,
+          "initialDigitalUsdBalance": 0,
+          "physicalUsdBalance": 0,
+          "initialPhysicalUsdBalance": 0,
+          "createdAt": "1970-01-01T00:00:00.000Z",
+          "updatedAt": "2026-12-02T20:38:35.452Z",
+          "balanceBaseVes": 1220.84,
+          "balanceBaseDigitalUsd": 0,
+          "balanceBasePhysicalUsd": 0,
+          "balanceBaseUpdatedAt": "2026-12-02T20:38:35.452Z"
+        },
+        {
+          "name": "Efectivo ($)",
+          "type": "cash_usd",
+          "currency": "USD",
+          "initialBalance": 1279,
+          "color": "#10B981",
+          "icon": "Banknote",
+          "id": "acc-7",
+          "currentBalance": 1933,
+          "digitalUsdBalance": 0,
+          "initialDigitalUsdBalance": 0,
+          "physicalUsdBalance": 0,
+          "initialPhysicalUsdBalance": 0,
+          "createdAt": "1970-01-01T00:00:00.000Z",
+          "updatedAt": "2026-12-02T20:34:59.075Z",
+          "balanceBaseVes": 1380.78,
+          "balanceBaseDigitalUsd": 0,
+          "balanceBasePhysicalUsd": 0,
+          "balanceBaseUpdatedAt": "2026-12-02T20:34:59.075Z"
+        }
+      ]
+    },
     {
       "id": "audit-batch-acc-1796243699075",
       "timestamp": "2026-12-02T20:34:59.075Z",
