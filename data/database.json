@@ -1,7 +1,7 @@
 {
   "version": 1,
   "serverCreatedAt": "2026-11-02T14:54:19.941Z",
-  "lastUpdated": "2026-12-02T13:31:07.718Z",
+  "lastUpdated": "2026-12-02T19:32:16.221Z",
   "accounts": [
     {
       "id": "acc-1",
@@ -2111,6 +2111,23 @@
   ],
   "debts": [
     {
+      "id": "debt-1796239935830-139yk",
+      "debtType": "receivable",
+      "debtorName": "Daniel Sanchez",
+      "concept": "Prestamo 100",
+      "originalAmount": 105,
+      "currencyType": "USD_USDT",
+      "appliedRateAtCreation": 1073.7982,
+      "remainingAmount": 105,
+      "status": "pending",
+      "dueDate": "2027-01-11",
+      "peggedUsdAmount": 105,
+      "lastCalculatedRate": 1073.7982,
+      "createdAt": "2026-12-02T19:32:15.831Z",
+      "updatedAt": "2026-12-02T19:32:15.831Z",
+      "payments": []
+    },
+    {
       "id": "debt-1794516382472-ev7mb",
       "debtorName": "Papa",
       "concept": "Préstamo retiro de zapatos",
@@ -2734,10 +2751,10 @@
   ],
   "rates": {
     "bcv": 932.0864,
-    "usdt": 1065.6735,
-    "lastUpdated": "2026-12-02T13:01:11.873Z",
+    "usdt": 1073.7982,
+    "lastUpdated": "2026-12-02T19:01:03.062Z",
     "isManualOverride": false,
-    "spreadPercent": 14.33
+    "spreadPercent": 15.2
   },
   "historicalRates": {
     "2026-11-03": {
