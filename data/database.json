@@ -1,7 +1,7 @@
 {
   "version": 1,
   "serverCreatedAt": "2026-11-02T14:54:19.941Z",
-  "lastUpdated": "2026-12-02T19:32:16.221Z",
+  "lastUpdated": "2026-12-02T19:32:57.249Z",
   "accounts": [
     {
       "id": "acc-1",
@@ -2128,22 +2128,6 @@
       "payments": []
     },
     {
-      "id": "debt-1794516382472-ev7mb",
-      "debtorName": "Papa",
-      "concept": "Préstamo retiro de zapatos",
-      "originalAmount": 30238.03,
-      "currencyType": "VES_BCV",
-      "appliedRateAtCreation": 904.4485,
-      "peggedUsdAmount": 33.1694,
-      "remainingAmount": 30238.03,
-      "status": "pending",
-      "debtType": "receivable",
-      "createdAt": "2026-11-12T17:45:00.000Z",
-      "updatedAt": "2026-11-12T20:46:22.472Z",
-      "payments": [],
-      "lastCalculatedRate": 911.6243
-    },
-    {
       "id": "debt-1793806996496-kzstz",
       "debtType": "receivable",
       "debtorName": "Chuy Vultur",
@@ -2733,6 +2717,11 @@
   ],
   "auditLogs": [],
   "deletedItems": [
+    {
+      "id": "debt-1794516382472-ev7mb",
+      "type": "debt",
+      "deletedAt": "2026-12-02T19:32:56.951Z"
+    },
     {
       "id": "debt-1793753085019-79so3",
       "type": "debt",
