@@ -145,3 +145,76 @@ export function filterTransactionsInRange(
     return d >= start && d <= end;
   });
 }
+
+/**
+ * Formats a local Date as `YYYY-MM-DD` without UTC timezone shift.
+ */
+export function formatDateInputValue(date: Date): string {
+  const y = date.getFullYear();
+  const m = String(date.getMonth() + 1).padStart(2, '0');
+  const d = String(date.getDate()).padStart(2, '0');
+  return `${y}-${m}-${d}`;
+}
+
+/**
+ * Parses `YYYY-MM-DD` strictly as local calendar midnight to avoid UTC-4 off-by-one shifts.
+ */
+export function parseLocalDateInput(value: string): Date | null {
+  const match = /^(\d{4})-(\d{2})-(\d{2})$/.exec(value.trim());
+  if (!match) return null;
+  const year = Number(match[1]);
+  const monthIdx = Number(match[2]) - 1;
+  const day = Number(match[3]);
+  const parsed = new Date(year, monthIdx, day, 0, 0, 0, 0);
+  if (
+    parsed.getFullYear() !== year ||
+    parsed.getMonth() !== monthIdx ||
+    parsed.getDate() !== day
+  ) {
+    return null;
+  }
+  return parsed;
+}
+
+const MS_PER_DAY = 86_400_000;
+
+function toUtcDayStamp(date: Date): number {
+  return Date.UTC(date.getFullYear(), date.getMonth(), date.getDate());
+}
+
+/**
+ * Computes integer day offset from `referenceDate` for a `YYYY-MM-DD` input string.
+ */
+export function getDayOffsetFromDateInput(
+  value: string,
+  referenceDate: Date = new Date()
+): number | null {
+  const parsed = parseLocalDateInput(value);
+  if (!parsed) return null;
+  return Math.round((toUtcDayStamp(parsed) - toUtcDayStamp(referenceDate)) / MS_PER_DAY);
+}
+
+/**
+ * Computes integer calendar week (Monday-Sunday) offset from `referenceDate` for a `YYYY-MM-DD` input string.
+ */
+export function getWeekOffsetFromDateInput(
+  value: string,
+  referenceDate: Date = new Date()
+): number | null {
+  const parsed = parseLocalDateInput(value);
+  if (!parsed) return null;
+  const pickedMonday = getWeekBounds(parsed).monday;
+  const refMonday = getWeekBounds(referenceDate).monday;
+  return Math.round((toUtcDayStamp(pickedMonday) - toUtcDayStamp(refMonday)) / (7 * MS_PER_DAY));
+}
+
+/**
+ * Computes integer month offset from `referenceDate` for a given year and 0-based month index.
+ */
+export function getMonthOffset(
+  year: number,
+  monthIndex: number,
+  referenceDate: Date = new Date()
+): number {
+  return (year - referenceDate.getFullYear()) * 12 + (monthIndex - referenceDate.getMonth());
+}

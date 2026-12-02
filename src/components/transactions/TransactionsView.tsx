@@ -9,6 +9,8 @@ import {
   Pencil,
   PlusCircle, 
   Calendar,
+  ChevronLeft,
+  ChevronRight,
   Wallet,
   Download
 } from 'lucide-react';
@@ -16,6 +18,15 @@ import { useApp } from '../../context/AppContext';
 import { RatesService } from '../../services/ratesService';
 import { StorageService } from '../../services/storageService';
 import { TimeFilter, TransactionType, Transaction, Account, SubFundType, Currency } from '../../types';
+import {
+  FLOW_FILTER_OPTIONS,
+  MONTH_NAMES_LONG,
+  formatDateInputValue,
+  getDayOffsetFromDateInput,
+  getMonthOffset,
+  getSinglePeriodRange,
+  getWeekOffsetFromDateInput
+} from '../../utils/periodUtils';
 
 export const TransactionsView: React.FC = () => {
   const { 
@@ -33,6 +44,42 @@ export const TransactionsView: React.FC = () => {
   const [search, setSearch] = useState('');
   const [typeFilter, setTypeFilter] = useState<'all' | TransactionType>('all');
   const [selectedAccount, setSelectedAccount] = useState<string>('all');
+  const [periodOffset, setPeriodOffset] = useState<number>(0);
+  const [showAllDates, setShowAllDates] = useState<boolean>(false);
+
+  const activePeriod = useMemo(
+    () => getSinglePeriodRange(timeFilter, periodOffset),
+    [timeFilter, periodOffset]
+  );
+
+  const availableYears = useMemo(() => {
+    const currentYear = new Date().getFullYear();
+    let minYear = currentYear - 4;
+    let maxYear = currentYear + 1;
+    const activeYear = activePeriod.start.getFullYear();
+    if (activeYear < minYear) minYear = activeYear;
+    if (activeYear > maxYear) maxYear = activeYear;
+
+    transactions.forEach(t => {
+      const y = new Date(t.date).getFullYear();
+      if (!isNaN(y)) {
+        if (y < minYear) minYear = y;
+        if (y > maxYear) maxYear = y;
+      }
+    });
+
+    const years: number[] = [];
+    for (let y = maxYear; y >= minYear; y--) {
+      years.push(y);
+    }
+    return years;
+  }, [transactions, activePeriod]);
+
+  const handleSelectTimeFilter = (filter: TimeFilter) => {
+    setShowAllDates(false);
+    setTimeFilter(filter);
+    setPeriodOffset(0);
+  };
 
   // Memoized running balance impacts across all transactions in history
   const balanceImpacts = useMemo(() => {
@@ -69,7 +116,6 @@ export const TransactionsView: React.FC = () => {
 
   // Filter transactions
   const filteredList = useMemo(() => {
-    const now = new Date();
     return transactions.filter(t => {
       // Search query filter
       if (search.trim()) {
@@ -90,24 +136,10 @@ export const TransactionsView: React.FC = () => {
       }
 
       // Time period filter
+      if (showAllDates) return true;
       const txDate = new Date(t.date);
-      if (isNaN(txDate.getTime())) return true;
-
-      if (timeFilter === 'daily') {
-        return txDate.toDateString() === now.toDateString();
-      }
-      if (timeFilter === 'weekly') {
-        const diffDays = (now.getTime() - txDate.getTime()) / (1000 * 3600 * 24);
-        return diffDays >= 0 && diffDays <= 7;
-      }
-      if (timeFilter === 'monthly') {
-        return txDate.getFullYear() === now.getFullYear() && txDate.getMonth() === now.getMonth();
-      }
-      if (timeFilter === 'yearly') {
-        return txDate.getFullYear() === now.getFullYear();
-      }
-
-      return true;
+      if (isNaN(txDate.getTime())) return false;
+      return txDate >= activePeriod.start && txDate <= activePeriod.end;
     }).sort((a, b) => {
       // Orden estrictamente descendente: el último movimiento registrado sale de primero
       const timeB = new Date(b.date || b.createdAt || 0).getTime();
@@ -117,7 +149,7 @@ export const TransactionsView: React.FC = () => {
       const createdA = new Date(a.createdAt || 0).getTime();
       return createdB - createdA;
     });
-  }, [transactions, search, typeFilter, selectedAccount, timeFilter]);
+  }, [transactions, search, typeFilter, selectedAccount, showAllDates, activePeriod]);
 
   const handleDelete = (id: string, concept: string) => {
     if (window.confirm(`¿Estás seguro de eliminar el movimiento "${concept}"? El saldo de la cuenta será recalculado automáticamente.`)) {
@@ -255,23 +287,152 @@ export const TransactionsView: React.FC = () => {
           </div>
 
           {/* Time Filter Pills */}
-          <div className="flex items-center gap-1 p-0.5 rounded-xl bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-[11px] font-semibold self-start sm:self-auto">
-            {(['daily', 'weekly', 'monthly', 'yearly'] as TimeFilter[]).map((f) => (
+          <div className="flex items-center gap-1 p-0.5 rounded-xl bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-[11px] font-semibold self-start sm:self-auto overflow-x-auto">
+            {FLOW_FILTER_OPTIONS.map(({ key, label }) => (
               <button
-                key={f}
-                onClick={() => setTimeFilter(f)}
-                className={`px-2.5 py-1 rounded-lg transition-all ${
-                  timeFilter === f
+                key={key}
+                type="button"
+                onClick={() => handleSelectTimeFilter(key)}
+                className={`px-2.5 py-1 rounded-lg transition-all whitespace-nowrap ${
+                  !showAllDates && timeFilter === key
                     ? 'bg-white dark:bg-slate-900 text-emerald-600 dark:text-emerald-400 font-bold shadow-sm'
-                    : 'text-slate-600 dark:text-slate-400'
+                    : 'text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white'
                 }`}
               >
-                {f === 'daily' ? 'Día' : f === 'weekly' ? 'Semana' : f === 'monthly' ? 'Mes' : 'Año'}
+                {label}
               </button>
             ))}
+            <button
+              type="button"
+              onClick={() => setShowAllDates(true)}
+              className={`px-2.5 py-1 rounded-lg transition-all whitespace-nowrap ${
+                showAllDates
+                  ? 'bg-white dark:bg-slate-900 text-emerald-600 dark:text-emerald-400 font-bold shadow-sm'
+                  : 'text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white'
+              }`}
+            >
+              Todo
+            </button>
           </div>
 
         </div>
+
+        {/* Specific Date / Week / Month / Year Picker Row */}
+        {!showAllDates && (
+          <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2.5 pt-2 border-t border-slate-100 dark:border-slate-800">
+            <div className="flex items-center gap-2">
+              <div className="flex items-center bg-slate-100 dark:bg-slate-800 rounded-xl p-0.5 border border-slate-200 dark:border-slate-700">
+                <button
+                  type="button"
+                  onClick={() => setPeriodOffset(prev => prev - 1)}
+                  className="p-1.5 rounded-lg text-slate-600 dark:text-slate-300 hover:bg-white dark:hover:bg-slate-700 hover:text-slate-900 dark:hover:text-white transition-all"
+                  title="Período anterior"
+                  aria-label="Período anterior"
+                >
+                  <ChevronLeft className="w-4 h-4" />
+                </button>
+                <span className="px-2.5 text-xs font-bold text-slate-800 dark:text-slate-200 min-w-[130px] text-center select-none">
+                  {activePeriod.label}
+                </span>
+                <button
+                  type="button"
+                  onClick={() => setPeriodOffset(prev => prev + 1)}
+                  className="p-1.5 rounded-lg text-slate-600 dark:text-slate-300 hover:bg-white dark:hover:bg-slate-700 hover:text-slate-900 dark:hover:text-white transition-all"
+                  title="Período siguiente"
+                  aria-label="Período siguiente"
+                >
+                  <ChevronRight className="w-4 h-4" />
+                </button>
+              </div>
+
+              {periodOffset !== 0 && (
+                <button
+                  type="button"
+                  onClick={() => setPeriodOffset(0)}
+                  className="px-2.5 py-1 rounded-xl text-[11px] font-bold bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 hover:bg-emerald-500/20 border border-emerald-500/30 transition-all"
+                  title="Volver al período actual"
+                >
+                  Actual
+                </button>
+              )}
+
+              <span className="text-[11px] font-semibold text-slate-500 dark:text-slate-400">
+                ({filteredList.length} mov.)
+              </span>
+            </div>
+
+            <div className="flex items-center gap-2 flex-wrap">
+              {(timeFilter === 'daily' || timeFilter === 'weekly') && (
+                <label className="flex items-center gap-2 text-xs text-slate-600 dark:text-slate-400 font-medium">
+                  <Calendar className="w-3.5 h-3.5 text-emerald-500" />
+                  <span>{timeFilter === 'daily' ? 'Elegir día:' : 'Semana del:'}</span>
+                  <input
+                    type="date"
+                    value={formatDateInputValue(activePeriod.start)}
+                    onChange={(e) => {
+                      const nextOffset = timeFilter === 'daily'
+                        ? getDayOffsetFromDateInput(e.target.value)
+                        : getWeekOffsetFromDateInput(e.target.value);
+                      if (nextOffset !== null) setPeriodOffset(nextOffset);
+                    }}
+                    className="px-2.5 py-1.5 rounded-xl bg-slate-100 dark:bg-slate-800 text-slate-900 dark:text-white text-xs font-semibold border border-slate-200 dark:border-slate-700 focus:outline-none focus:ring-2 focus:ring-emerald-500"
+                  />
+                </label>
+              )}
+
+              {timeFilter === 'monthly' && (
+                <div className="flex items-center gap-2">
+                  <Calendar className="w-3.5 h-3.5 text-emerald-500" />
+                  <select
+                    aria-label="Seleccionar mes"
+                    value={activePeriod.start.getMonth()}
+                    onChange={(e) => {
+                      const monthIdx = Number(e.target.value);
+                      setPeriodOffset(getMonthOffset(activePeriod.start.getFullYear(), monthIdx));
+                    }}
+                    className="px-2.5 py-1.5 rounded-xl bg-slate-100 dark:bg-slate-800 text-slate-900 dark:text-white text-xs font-semibold border border-slate-200 dark:border-slate-700 focus:outline-none focus:ring-2 focus:ring-emerald-500"
+                  >
+                    {MONTH_NAMES_LONG.map((mName, idx) => (
+                      <option key={mName} value={idx}>{mName}</option>
+                    ))}
+                  </select>
+                  <select
+                    aria-label="Seleccionar año"
+                    value={activePeriod.start.getFullYear()}
+                    onChange={(e) => {
+                      const yearVal = Number(e.target.value);
+                      setPeriodOffset(getMonthOffset(yearVal, activePeriod.start.getMonth()));
+                    }}
+                    className="px-2.5 py-1.5 rounded-xl bg-slate-100 dark:bg-slate-800 text-slate-900 dark:text-white text-xs font-semibold border border-slate-200 dark:border-slate-700 focus:outline-none focus:ring-2 focus:ring-emerald-500"
+                  >
+                    {availableYears.map(y => (
+                      <option key={y} value={y}>{y}</option>
+                    ))}
+                  </select>
+                </div>
+              )}
+
+              {timeFilter === 'yearly' && (
+                <div className="flex items-center gap-2">
+                  <Calendar className="w-3.5 h-3.5 text-emerald-500" />
+                  <select
+                    aria-label="Seleccionar año"
+                    value={activePeriod.start.getFullYear()}
+                    onChange={(e) => {
+                      const yearVal = Number(e.target.value);
+                      setPeriodOffset(yearVal - new Date().getFullYear());
+                    }}
+                    className="px-2.5 py-1.5 rounded-xl bg-slate-100 dark:bg-slate-800 text-slate-900 dark:text-white text-xs font-semibold border border-slate-200 dark:border-slate-700 focus:outline-none focus:ring-2 focus:ring-emerald-500"
+                  >
+                    {availableYears.map(y => (
+                      <option key={y} value={y}>{y}</option>
+                    ))}
+                  </select>
+                </div>
+              )}
+            </div>
+          </div>
+        )}
       </div>
 
       {/* Movements Table / List */}
