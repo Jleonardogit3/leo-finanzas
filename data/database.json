@@ -1,7 +1,7 @@
 {
   "version": 1,
   "serverCreatedAt": "2026-11-02T14:54:19.941Z",
-  "lastUpdated": "2026-12-02T19:34:06.182Z",
+  "lastUpdated": "2026-12-02T19:38:10.817Z",
   "accounts": [
     {
       "id": "acc-1",
@@ -2278,14 +2278,16 @@
       "debtType": "receivable",
       "debtorName": "Anggela",
       "concept": "Prestamos y servicios pendientes",
-      "originalAmount": 98,
+      "originalAmount": 104,
       "currencyType": "USD_USDT",
-      "appliedRateAtCreation": 1004.3248,
-      "remainingAmount": 98,
+      "appliedRateAtCreation": 1073.7982,
+      "remainingAmount": 104,
       "status": "pending",
       "createdAt": "2026-11-03T21:51:42.950Z",
-      "updatedAt": "2026-11-03T21:51:42.950Z",
-      "payments": []
+      "updatedAt": "2026-12-02T19:38:10.424Z",
+      "payments": [],
+      "peggedUsdAmount": 104,
+      "lastCalculatedRate": 1073.7982
     },
     {
       "id": "debt-1793742657746-2tykb",
