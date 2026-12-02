@@ -1,7 +1,7 @@
 {
   "version": 1,
   "serverCreatedAt": "2026-11-02T14:54:19.941Z",
-  "lastUpdated": "2026-12-02T19:32:57.249Z",
+  "lastUpdated": "2026-12-02T19:33:45.561Z",
   "accounts": [
     {
       "id": "acc-1",
@@ -2248,14 +2248,16 @@
       "debtType": "receivable",
       "debtorName": "Joan",
       "concept": "Préstamo bs",
-      "originalAmount": 61,
+      "originalAmount": 38,
       "currencyType": "USD_USDT",
-      "appliedRateAtCreation": 891.1054,
-      "remainingAmount": 61,
+      "appliedRateAtCreation": 1073.7982,
+      "remainingAmount": 38,
       "status": "pending",
       "createdAt": "2026-11-03T22:02:09.114Z",
-      "updatedAt": "2026-11-04T19:30:16.225Z",
-      "payments": []
+      "updatedAt": "2026-12-02T19:33:45.153Z",
+      "payments": [],
+      "peggedUsdAmount": 38,
+      "lastCalculatedRate": 1073.7982
     },
     {
       "id": "debt-1793742821497-83pub",
