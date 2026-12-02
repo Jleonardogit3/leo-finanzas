@@ -43,6 +43,15 @@ import { RatesService } from '../../services/ratesService';
 import { StorageService } from '../../services/storageService';
 import { TimeFilter, Category, Account, SubFundType, Currency } from '../../types';
 import { AVAILABLE_CATEGORY_COLORS } from '../../utils/constants';
+import {
+  FLOW_FILTER_OPTIONS,
+  MONTH_NAMES_LONG,
+  MONTH_NAMES_SHORT,
+  filterTransactionsInRange,
+  formatWeekRangeLabel,
+  getSinglePeriodRange,
+  getWeekBounds
+} from '../../utils/periodUtils';
 
 interface CustomDonutTooltipProps {
   active?: boolean;
@@ -156,6 +165,15 @@ export const DashboardView: React.FC = () => {
   // Period Navigation Offset (0: current period, -1: 1 period back, +1: 1 period forward)
   const [periodOffset, setPeriodOffset] = useState<number>(0);
 
+  // Flujo del Período filter & navigation offset (Día, Semana, Mes, Año)
+  const [flowFilter, setFlowFilter] = useState<TimeFilter>('monthly');
+  const [flowOffset, setFlowOffset] = useState<number>(0);
+
+  const handleFlowFilterChange = (filter: TimeFilter) => {
+    setFlowFilter(filter);
+    setFlowOffset(0);
+  };
+
   // Memoized running balance impacts across all transactions in history
   const balanceImpacts = useMemo(() => {
     return StorageService.computeRunningBalanceImpacts(transactions, accounts);
@@ -189,18 +207,9 @@ export const DashboardView: React.FC = () => {
     if (timeFilter === 'daily') {
       // Week from Monday to Sunday based on periodOffset
       const targetDate = new Date(now.getFullYear(), now.getMonth(), now.getDate() + (periodOffset * 7));
-      const day = targetDate.getDay();
-      const diffToMonday = day === 0 ? -6 : 1 - day;
-      const monday = new Date(targetDate.getFullYear(), targetDate.getMonth(), targetDate.getDate() + diffToMonday);
-      monday.setHours(0, 0, 0, 0);
+      const { monday, sunday } = getWeekBounds(targetDate);
 
-      const sunday = new Date(monday.getFullYear(), monday.getMonth(), monday.getDate() + 6);
-      sunday.setHours(23, 59, 59, 999);
-
-      return transactions.filter(t => {
-        const d = new Date(t.date);
-        return d >= monday && d <= sunday;
-      });
+      return filterTransactionsInRange(transactions, monday, sunday);
     }
 
     if (timeFilter === 'weekly') {
@@ -241,12 +250,22 @@ export const DashboardView: React.FC = () => {
     });
   }, [timeFilter, periodOffset, transactions]);
 
-  // Period Metrics (Income, Expense, Net) based on active navigated period
+  // Single-period range and metrics for "Flujo del Período" card (Día, Semana, Mes, Año)
+  const flowPeriod = useMemo(
+    () => getSinglePeriodRange(flowFilter, flowOffset),
+    [flowFilter, flowOffset]
+  );
+
+  const flowPeriodTransactions = useMemo(
+    () => filterTransactionsInRange(transactions, flowPeriod.start, flowPeriod.end),
+    [transactions, flowPeriod]
+  );
+
   const { periodIncomeUsd, periodExpenseUsd, netSavingsUsd, savingsRate } = useMemo(() => {
     let inc = 0;
     let exp = 0;
 
-    activePeriodTransactions.forEach(t => {
+    flowPeriodTransactions.forEach(t => {
       const valUsd = RatesService.convert(t.amount, t.currency, 'USD', 'USDT', rates);
       if (t.type === 'income') {
         inc += valUsd;
@@ -264,31 +283,20 @@ export const DashboardView: React.FC = () => {
       netSavingsUsd: net,
       savingsRate: Number(rate.toFixed(1))
     };
-  }, [activePeriodTransactions, rates]);
+  }, [flowPeriodTransactions, rates]);
 
   // Dynamic label and subtitle according to active timeFilter and navigation offset
   const { periodLabel, chartSubtitle } = useMemo(() => {
-    const monthNamesShort = ['Ene', 'Feb', 'Mar', 'Abr', 'May', 'Jun', 'Jul', 'Ago', 'Sep', 'Oct', 'Nov', 'Dic'];
-    const monthNamesLong = ['Enero', 'Febrero', 'Marzo', 'Abril', 'Mayo', 'Junio', 'Julio', 'Agosto', 'Septiembre', 'Octubre', 'Noviembre', 'Diciembre'];
+    const monthNamesShort = MONTH_NAMES_SHORT;
+    const monthNamesLong = MONTH_NAMES_LONG;
     const now = new Date();
 
     if (timeFilter === 'daily') {
       const targetDate = new Date(now.getFullYear(), now.getMonth(), now.getDate() + (periodOffset * 7));
-      const day = targetDate.getDay();
-      const diffToMonday = day === 0 ? -6 : 1 - day;
-      const monday = new Date(targetDate.getFullYear(), targetDate.getMonth(), targetDate.getDate() + diffToMonday);
-      const sunday = new Date(monday.getFullYear(), monday.getMonth(), monday.getDate() + 6);
-
-      const mMonth = monthNamesShort[monday.getMonth()];
-      const sMonth = monthNamesShort[sunday.getMonth()];
-      const year = sunday.getFullYear();
-
-      const label = monday.getMonth() === sunday.getMonth()
-        ? `Semana ${monday.getDate()} - ${sunday.getDate()} ${sMonth}, ${year}`
-        : `Semana ${monday.getDate()} ${mMonth} - ${sunday.getDate()} ${sMonth}, ${year}`;
+      const { monday, sunday } = getWeekBounds(targetDate);
 
       return {
-        periodLabel: label,
+        periodLabel: `Semana ${formatWeekRangeLabel(monday, sunday)}`,
         chartSubtitle: 'Valores en USD (Lunes a Domingo)'
       };
     }
@@ -335,16 +343,13 @@ export const DashboardView: React.FC = () => {
 
   // Income vs Expense Chart Data (Dynamically adapted to active timeFilter and offset)
   const incomeExpenseChartData = useMemo(() => {
-    const monthNamesShort = ['Ene', 'Feb', 'Mar', 'Abr', 'May', 'Jun', 'Jul', 'Ago', 'Sep', 'Oct', 'Nov', 'Dic'];
+    const monthNamesShort = MONTH_NAMES_SHORT;
     const now = new Date();
 
     if (timeFilter === 'daily') {
       // 7 days from Monday to Sunday
       const targetDate = new Date(now.getFullYear(), now.getMonth(), now.getDate() + (periodOffset * 7));
-      const day = targetDate.getDay();
-      const diffToMonday = day === 0 ? -6 : 1 - day;
-      const monday = new Date(targetDate.getFullYear(), targetDate.getMonth(), targetDate.getDate() + diffToMonday);
-      monday.setHours(0, 0, 0, 0);
+      const { monday } = getWeekBounds(targetDate);
 
       const dayNames = ['Lun', 'Mar', 'Mié', 'Jue', 'Vie', 'Sáb', 'Dom'];
       const days: { key: string; name: string; Ingresos: number; Egresos: number }[] = [];
@@ -663,13 +668,72 @@ export const DashboardView: React.FC = () => {
         {/* Card 2: Period Cashflow Summary */}
         <div className="p-3.5 sm:p-6 rounded-2xl sm:rounded-3xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-sm flex flex-col justify-between">
           <div>
-            <div className="flex items-center justify-between mb-2.5 sm:mb-3">
+            <div className="flex items-center justify-between mb-2">
               <span className="text-[10px] sm:text-xs font-bold uppercase tracking-wider text-slate-600 dark:text-slate-400">
                 Flujo del Período
               </span>
-              <span className="text-[10px] sm:text-xs font-semibold text-emerald-600 dark:text-emerald-400">
+              <span className={`text-[10px] sm:text-xs font-semibold ${savingsRate >= 0 ? 'text-emerald-600 dark:text-emerald-400' : 'text-rose-600 dark:text-rose-400'}`}>
                 Ahorro: {savingsRate}%
               </span>
+            </div>
+
+            {/* Selector Día / Semana / Mes / Año y navegación de período */}
+            <div className="space-y-2 mb-2.5 sm:mb-3">
+              <div className="grid grid-cols-4 gap-1 p-1 rounded-xl bg-slate-100 dark:bg-slate-800/90 border border-slate-200/70 dark:border-slate-700/70 text-[11px] font-semibold">
+                {FLOW_FILTER_OPTIONS.map(({ key, label }) => {
+                  const isActive = flowFilter === key;
+                  return (
+                    <button
+                      key={key}
+                      type="button"
+                      onClick={() => handleFlowFilterChange(key)}
+                      className={`py-1 px-1.5 rounded-lg transition-all text-center ${
+                        isActive
+                          ? 'bg-white dark:bg-slate-900 text-emerald-600 dark:text-emerald-400 font-bold shadow-sm'
+                          : 'text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white'
+                      }`}
+                    >
+                      {label}
+                    </button>
+                  );
+                })}
+              </div>
+
+              <div className="flex items-center justify-between gap-1.5 px-1.5 py-1 rounded-xl bg-slate-50 dark:bg-slate-800/50 border border-slate-200/60 dark:border-slate-800">
+                <button
+                  type="button"
+                  onClick={() => setFlowOffset(prev => prev - 1)}
+                  className="p-1 rounded-lg text-slate-500 dark:text-slate-400 hover:bg-white dark:hover:bg-slate-700 hover:text-slate-900 dark:hover:text-white transition-all"
+                  title="Período anterior"
+                  aria-label="Período anterior"
+                >
+                  <ChevronLeft className="w-3.5 h-3.5" />
+                </button>
+                <div className="flex items-center gap-1.5 min-w-0">
+                  <span className="text-[11px] font-bold text-slate-700 dark:text-slate-200 truncate">
+                    {flowPeriod.label}
+                  </span>
+                  {flowOffset !== 0 && (
+                    <button
+                      type="button"
+                      onClick={() => setFlowOffset(0)}
+                      className="px-1.5 py-0.5 rounded-md text-[10px] font-bold bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 hover:bg-emerald-500/20 flex-shrink-0"
+                      title="Volver al período actual"
+                    >
+                      Actual
+                    </button>
+                  )}
+                </div>
+                <button
+                  type="button"
+                  onClick={() => setFlowOffset(prev => prev + 1)}
+                  className="p-1 rounded-lg text-slate-500 dark:text-slate-400 hover:bg-white dark:hover:bg-slate-700 hover:text-slate-900 dark:hover:text-white transition-all"
+                  title="Período siguiente"
+                  aria-label="Período siguiente"
+                >
+                  <ChevronRight className="w-3.5 h-3.5" />
+                </button>
+              </div>
             </div>
 
             <div className="grid grid-cols-2 gap-2 sm:gap-3">
