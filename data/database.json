@@ -1,7 +1,7 @@
 {
   "version": 1,
   "serverCreatedAt": "2026-11-02T14:54:19.941Z",
-  "lastUpdated": "2026-12-02T20:32:29.204Z",
+  "lastUpdated": "2026-12-02T20:32:39.874Z",
   "accounts": [
     {
       "id": "acc-1",
@@ -2650,6 +2650,17 @@
     }
   ],
   "todos": [
+    {
+      "id": "todo-1796243559501-hzjdt",
+      "title": "Botas Tacticas",
+      "category": "purchase",
+      "priority": "medium",
+      "estimatedPrice": 70,
+      "currency": "USD",
+      "status": "pending",
+      "createdAt": "2026-12-02T20:32:39.501Z",
+      "updatedAt": "2026-12-02T20:32:39.501Z"
+    },
     {
       "id": "todo-1796243548806-x5uox",
       "title": "Zapatos deportivos",
