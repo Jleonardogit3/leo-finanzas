@@ -1,7 +1,7 @@
 {
   "version": 1,
   "serverCreatedAt": "2026-11-02T14:54:19.941Z",
-  "lastUpdated": "2026-12-03T13:32:39.440Z",
+  "lastUpdated": "2026-12-04T02:48:27.596Z",
   "accounts": [
     {
       "id": "acc-1",
@@ -2651,6 +2651,17 @@
   ],
   "todos": [
     {
+      "id": "todo-1796352507197-yrdwf",
+      "title": "Medias",
+      "category": "purchase",
+      "priority": "medium",
+      "estimatedPrice": 6,
+      "currency": "USD",
+      "status": "pending",
+      "createdAt": "2026-12-04T02:48:27.197Z",
+      "updatedAt": "2026-12-04T02:48:27.197Z"
+    },
+    {
       "id": "todo-1796243602360-8fu3g",
       "title": "Combo 6 franelas",
       "category": "purchase",
@@ -3367,10 +3378,10 @@
   ],
   "rates": {
     "bcv": 934.2954,
-    "usdt": 1078.3388,
-    "lastUpdated": "2026-12-03T13:01:13.679Z",
+    "usdt": 1082.2319,
+    "lastUpdated": "2026-12-03T21:01:19.574Z",
     "isManualOverride": false,
-    "spreadPercent": 15.42
+    "spreadPercent": 15.83
   },
   "historicalRates": {
     "2026-11-03": {
