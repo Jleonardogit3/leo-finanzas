@@ -1,7 +1,7 @@
 {
   "version": 1,
   "serverCreatedAt": "2026-11-02T14:54:19.941Z",
-  "lastUpdated": "2026-12-08T15:54:27.551Z",
+  "lastUpdated": "2026-12-08T15:54:45.345Z",
   "accounts": [
     {
       "id": "acc-1",
@@ -2698,11 +2698,11 @@
       "title": "Zapatos deportivos",
       "category": "purchase",
       "priority": "medium",
-      "estimatedPrice": 30,
+      "estimatedPrice": 40,
       "currency": "USD",
       "status": "pending",
       "createdAt": "2026-12-02T20:32:28.806Z",
-      "updatedAt": "2026-12-02T20:32:28.807Z"
+      "updatedAt": "2026-12-08T15:54:44.976Z"
     },
     {
       "id": "todo-1795703211041-95hqk",
