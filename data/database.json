@@ -1,7 +1,7 @@
 {
   "version": 1,
   "serverCreatedAt": "2026-11-02T14:54:19.941Z",
-  "lastUpdated": "2026-12-14T19:10:34.206Z",
+  "lastUpdated": "2026-12-14T20:57:42.001Z",
   "accounts": [
     {
       "id": "acc-1",
@@ -2672,17 +2672,6 @@
       "updatedAt": "2026-12-04T02:48:27.197Z"
     },
     {
-      "id": "todo-1796243602360-8fu3g",
-      "title": "Combo 6 franelas",
-      "category": "purchase",
-      "priority": "medium",
-      "estimatedPrice": 40,
-      "currency": "USD",
-      "status": "pending",
-      "createdAt": "2026-12-02T20:33:22.360Z",
-      "updatedAt": "2026-12-09T19:30:00.936Z"
-    },
-    {
       "id": "todo-1796243559501-hzjdt",
       "title": "Botas Tacticas",
       "category": "purchase",
@@ -2758,6 +2747,18 @@
       "status": "pending",
       "createdAt": "2026-11-26T13:28:37.389Z",
       "updatedAt": "2026-11-26T13:28:37.389Z"
+    },
+    {
+      "id": "todo-1796243602360-8fu3g",
+      "title": "Combo 6 franelas",
+      "category": "purchase",
+      "priority": "medium",
+      "estimatedPrice": 40,
+      "currency": "USD",
+      "status": "completed",
+      "createdAt": "2026-12-02T20:33:22.360Z",
+      "updatedAt": "2026-12-14T20:57:41.519Z",
+      "completedAt": "2026-12-14T20:57:41.519Z"
     }
   ],
   "auditLogs": [
@@ -3382,10 +3383,10 @@
   ],
   "rates": {
     "bcv": 939.3233,
-    "usdt": 1084.0352,
-    "lastUpdated": "2026-12-14T18:06:36.016Z",
+    "usdt": 1082.8428,
+    "lastUpdated": "2026-12-14T20:41:44.107Z",
     "isManualOverride": false,
-    "spreadPercent": 15.41
+    "spreadPercent": 15.28
   },
   "historicalRates": {
     "2026-11-03": {
