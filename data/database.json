@@ -1,7 +1,7 @@
 {
   "version": 1,
   "serverCreatedAt": "2026-11-02T14:54:19.941Z",
-  "lastUpdated": "2026-12-14T20:58:01.355Z",
+  "lastUpdated": "2026-12-14T20:58:03.967Z",
   "accounts": [
     {
       "id": "acc-1",
@@ -2672,17 +2672,6 @@
       "updatedAt": "2026-12-04T02:48:27.197Z"
     },
     {
-      "id": "todo-1795703211041-95hqk",
-      "title": "Bolso",
-      "category": "purchase",
-      "priority": "medium",
-      "estimatedPrice": 80,
-      "currency": "USD",
-      "status": "pending",
-      "createdAt": "2026-11-26T14:26:51.041Z",
-      "updatedAt": "2026-12-08T15:55:00.928Z"
-    },
-    {
       "id": "todo-1795700441149-5g1bu",
       "title": "Camisa",
       "category": "purchase",
@@ -2761,6 +2750,18 @@
       "createdAt": "2026-12-02T20:32:28.806Z",
       "updatedAt": "2026-12-14T20:58:00.904Z",
       "completedAt": "2026-12-14T20:58:00.904Z"
+    },
+    {
+      "id": "todo-1795703211041-95hqk",
+      "title": "Bolso",
+      "category": "purchase",
+      "priority": "medium",
+      "estimatedPrice": 80,
+      "currency": "USD",
+      "status": "completed",
+      "createdAt": "2026-11-26T14:26:51.041Z",
+      "updatedAt": "2026-12-14T20:58:03.536Z",
+      "completedAt": "2026-12-14T20:58:03.536Z"
     }
   ],
   "auditLogs": [
