@@ -1,7 +1,7 @@
 {
   "version": 1,
   "serverCreatedAt": "2026-11-02T14:54:19.941Z",
-  "lastUpdated": "2026-12-14T20:58:52.997Z",
+  "lastUpdated": "2026-12-14T21:00:06.606Z",
   "accounts": [
     {
       "id": "acc-1",
@@ -2650,6 +2650,17 @@
     }
   ],
   "todos": [
+    {
+      "id": "todo-1797282006160-vf5re",
+      "title": "Powerbank 20000mah",
+      "category": "purchase",
+      "priority": "medium",
+      "estimatedPrice": 75,
+      "currency": "USD",
+      "status": "pending",
+      "createdAt": "2026-12-14T21:00:06.160Z",
+      "updatedAt": "2026-12-14T21:00:06.161Z"
+    },
     {
       "id": "todo-1796352542476-t882n",
       "title": "Smart Watch",
