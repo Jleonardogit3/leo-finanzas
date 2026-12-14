@@ -1,7 +1,7 @@
 {
   "version": 1,
   "serverCreatedAt": "2026-11-02T14:54:19.941Z",
-  "lastUpdated": "2026-12-14T20:58:41.060Z",
+  "lastUpdated": "2026-12-14T20:58:52.997Z",
   "accounts": [
     {
       "id": "acc-1",
@@ -2695,15 +2695,15 @@
     },
     {
       "id": "todo-1796243602360-8fu3g",
-      "title": "Combo 6 franelas",
+      "title": "Combo 7 franelas",
       "category": "purchase",
       "priority": "medium",
-      "estimatedPrice": 40,
+      "estimatedPrice": 45,
       "currency": "USD",
       "status": "completed",
+      "completedAt": "2026-12-14T20:57:41.519Z",
       "createdAt": "2026-12-02T20:33:22.360Z",
-      "updatedAt": "2026-12-14T20:57:41.519Z",
-      "completedAt": "2026-12-14T20:57:41.519Z"
+      "updatedAt": "2026-12-14T20:58:52.534Z"
     },
     {
       "id": "todo-1796243559501-hzjdt",
