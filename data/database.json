@@ -1,7 +1,7 @@
 {
   "version": 1,
   "serverCreatedAt": "2026-11-02T14:54:19.941Z",
-  "lastUpdated": "2026-12-14T20:57:54.671Z",
+  "lastUpdated": "2026-12-14T20:58:01.355Z",
   "accounts": [
     {
       "id": "acc-1",
@@ -2672,17 +2672,6 @@
       "updatedAt": "2026-12-04T02:48:27.197Z"
     },
     {
-      "id": "todo-1796243548806-x5uox",
-      "title": "Zapatos deportivos",
-      "category": "purchase",
-      "priority": "medium",
-      "estimatedPrice": 40,
-      "currency": "USD",
-      "status": "pending",
-      "createdAt": "2026-12-02T20:32:28.806Z",
-      "updatedAt": "2026-12-08T15:54:44.976Z"
-    },
-    {
       "id": "todo-1795703211041-95hqk",
       "title": "Bolso",
       "category": "purchase",
@@ -2760,6 +2749,18 @@
       "createdAt": "2026-12-02T20:32:39.501Z",
       "updatedAt": "2026-12-14T20:57:54.201Z",
       "completedAt": "2026-12-14T20:57:54.201Z"
+    },
+    {
+      "id": "todo-1796243548806-x5uox",
+      "title": "Zapatos deportivos",
+      "category": "purchase",
+      "priority": "medium",
+      "estimatedPrice": 40,
+      "currency": "USD",
+      "status": "completed",
+      "createdAt": "2026-12-02T20:32:28.806Z",
+      "updatedAt": "2026-12-14T20:58:00.904Z",
+      "completedAt": "2026-12-14T20:58:00.904Z"
     }
   ],
   "auditLogs": [
