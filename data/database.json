@@ -1,7 +1,7 @@
 {
   "version": 1,
   "serverCreatedAt": "2026-11-02T14:54:19.941Z",
-  "lastUpdated": "2026-12-14T21:00:06.606Z",
+  "lastUpdated": "2026-12-15T12:54:11.683Z",
   "accounts": [
     {
       "id": "acc-1",
@@ -3398,11 +3398,11 @@
     }
   ],
   "rates": {
-    "bcv": 939.3233,
-    "usdt": 1082.8428,
-    "lastUpdated": "2026-12-14T20:41:44.107Z",
+    "bcv": 939.5581,
+    "usdt": 1066.9404,
+    "lastUpdated": "2026-12-15T12:06:51.767Z",
     "isManualOverride": false,
-    "spreadPercent": 15.28
+    "spreadPercent": 13.56
   },
   "historicalRates": {
     "2026-11-03": {
@@ -3528,6 +3528,10 @@
     "2026-12-14": {
       "bcv": 939.3233,
       "usdt": 1084.0352
+    },
+    "2026-12-15": {
+      "bcv": 939.5581,
+      "usdt": 1066.9404
     }
   }
 }
